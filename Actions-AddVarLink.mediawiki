@@ -1,0 +1,40 @@
+[[https://github.com/thica/ORCA-Remote/tree/master/src/wikidoc/images/orca.png]]
+= addvarlink =
+Defines an action to execute, if a specific variable will be changed
+
+<div style="overflow:auto; ">
+{| class="wikitable"
+! align="left" | Attribute
+! align="left" | Description
+|-
+|string
+|addvarlink
+|-
+|varname
+|Name of the variable where the trigger should be added
+|-
+|linktype
+|linktype: type of the trigger
+can be
+* 'widget': adds an "updatewidget" trigger
+* 'call": adds a "call" trigger
+* 'action': adds an action trigger
+|-
+|widgetname
+|Name of the widget to update, if linktype = 'widget'
+|-
+|actionname
+|Name of the function to call, if linktype = 'call'
+|-
+|parameters
+|Action Parameter in the format [{"parameter":"value",......},{....}] , if linktype = 'action'
+|-
+|delete
+|deletes the varlink if set to anything not empty
+|}</div>
+A short example:
+----<div style="overflow-x: auto;"><code><nowiki>
+<action name="" string="addvarlink" varname="ENDLESSKNOB_direction" linktype="widget" widgetname="Knob Endless Textdirection" />
+<action name="" string="addvarlink" varname="$dvar(definition_alias_mediaplayer_template)_CMD_NUMBERPADBUTTON[11]"  linktype="action" parameters='{"string":"setwidgetattribut","widgetname":"Button Number +@Page_Device_$dvar(definition_alias_mediaplayer_template)","attributename":"action","attributevalue":"$var($dvar(definition_alias_mediaplayer_template)_CMD_NUMBERPADBUTTON[11])"}' />
+</nowiki></code></div>
+----

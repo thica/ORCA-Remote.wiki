@@ -1,0 +1,41 @@
+[[https://github.com/thica/ORCA-Remote/tree/master/src/wikidoc/images/orca.png]]
+
+The mediaplayer_template is on of the most flexible definitions of ORCA. It is designed to fit for most devices which plays media, like TVs , DVB receiver, DVD/BR player, software player, streaming devices...
+There it is high customizable through the definition settings. Not all setting combinations will work, so therefore you might need to play around with the settings.
+Furthermore the template is used by the mediaplayer_wizards, which pushes tested settings into the mediaplayer_template and might add some functions as well.
+
+Key features:
+* Works for all screen sizes and orientations
+* Customizable interfaces for power control, volume control and main control
+* Customizable screen layout for use TV-Channels buttos OR Application start OR Device Commands
+* Customizable button commands and captions
+* Customizable gestures
+* Customizable volume control
+* Waiting for the device to completely booted / be online before passing further commands to the device (like fetching audio volume)
+
+
+[[https://github.com/thica/ORCA-Remote/blob/master/src/definitions/mediaplayer_template/wikidoc/mediaplayer_template_main_large_landscape.png]]
+
+The main page in large screen and landscape mode
+
+[[https://github.com/thica/ORCA-Remote/blob/master/src/definitions/mediaplayer_template/wikidoc/mediaplayer_template_main_small_landscape.png]]
+
+The main page in small screen and landscape mode
+
+[[https://github.com/thica/ORCA-Remote/blob/master/src/definitions/mediaplayer_template/wikidoc/mediaplayer_template_main_small_landscape_more.png]]
+
+The "More"... popup for main page in small screen and landscape mode
+
+[[https://github.com/thica/ORCA-Remote/blob/master/src/definitions/mediaplayer_template/wikidoc/mediaplayer_template_main_large_portrait.png]]
+
+The main page in large screen and portrait mode
+
+[[https://github.com/thica/ORCA-Remote/blob/master/src/definitions/mediaplayer_template/wikidoc/mediaplayer_template_main_small_portrait.png]]
+
+The main page in small screen and portrait mode
+
+[[https://github.com/thica/ORCA-Remote/blob/master/src/definitions/mediaplayer_template/wikidoc/mediaplayer_template_main_small_portrait_more.png]]
+
+The "More"... popup for main page in small screen and portrait mode
+
+

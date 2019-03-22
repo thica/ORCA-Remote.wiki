@@ -1,0 +1,27 @@
+[[https://github.com/thica/ORCA-Remote/tree/master/src/wikidoc/images/orca.png]]
+= playsound =
+Plays a given system sound
+This action will not modify the error code
+
+<div style="overflow:auto; ">
+{| border=1 class="wikitable"
+! align="left" | string
+! align="left" | soundname
+! align="left" | volume
+|-
+|playsound
+|sound name (defined by the sound-repository), could be a sound file as well
+|Sound volume. This is the relative sound to the user defined sound volume (0 to 100).
+|}</div>
+
+The following standards sounds should be available
+
+* startup
+* shutdown
+* error
+* message
+* question
+* notification
+* ring
+* success
+* click

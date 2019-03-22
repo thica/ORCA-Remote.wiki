@@ -1,0 +1,13 @@
+[[https://github.com/thica/ORCA-Remote/tree/master/src/wikidoc/images/orca.png]]
+= Script to translate keycodes to symbolic names =
+
+Core script to translate keycodes to symbolic names
+<div style="overflow:auto; ">
+{| class="wikitable"
+! align="left" | Attribute
+! align="left" | Description
+|-
+|cmd_type
+|The requested helper function: Only "Register" od "UnRegister"
+|}</div>
+

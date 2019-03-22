@@ -1,0 +1,17 @@
+[[https://github.com/thica/ORCA-Remote/tree/master/src/wikidoc/images/orca.png]]
+= disabletransmitterpicture =
+Hides the Transmitterpicture. ORCA hides the transmitterpicture by default, after a command has been send to an interface. There is no need to call it manually, but you can do so if required.
+
+<div style="overflow:auto; ">
+{| class="wikitable"
+! align="left" | Attribute
+! align="left" | Description
+|-
+|string
+|disabletransmitterpicture
+|}</div>
+A short example:
+----<div style="overflow-x: auto;"><code><nowiki>
+<action name="" string="disabletransmitterpicture" />
+</nowiki></code></div>
+----

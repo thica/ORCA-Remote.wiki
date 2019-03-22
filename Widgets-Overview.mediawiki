@@ -1,0 +1,31 @@
+[[https://github.com/thica/ORCA-Remote/tree/master/src/wikidoc/images/orca.png]]
+
+Widgets are elements you can place on the screen. There are widgets to show information (Text, Pictures, etc), Widgets to start actions (Buttons, Backgrounds), and Widgets to structure your definition (Anchors).
+
+Widgets are defined by a xml line as part of your page definition. You can control position, size, captions and other attributes of your widget by adjusting the xml attributes of your widget in the xml section.
+
+The following widgets are available
+
+* [[Widgets-GESTURERECORDER|GestureRecorder]]
+* [[Widgets-ITACH2KEENE|ITach2Keene]]
+* [[Widgets-DROPDOWN|DropDown]]
+* [[Widgets-PICTURE|Picture]]
+* [[Widgets-TEXTINPUT|TextInput]]
+* [[Widgets-CIRCLE|Circle]]
+* [[Widgets-FileViewer|FileViewer]]
+* [[Widgets-SLIDER|Slider]]
+* [[Widgets-BUTTON|Button]]
+* [[Widgets-Overview|Overview]]
+* [[Widgets-Common Attributes|Common Attributes]]
+* [[Widgets-KNOB|Knob]]
+* [[Widgets-BACKGROUND|Background]]
+* [[Widgets-FILEBROWSER|FileBrowser]]
+* [[Widgets-RECTANGLE|Rectangle]]
+* [[Widgets-SETTINGS|Settings]]
+* [[Widgets-ANCHOR|Anchor]]
+* [[Widgets-ITACH2KEENE|ITach2Keene]]
+* [[Widgets-VIDEO|Video]]
+* [[Widgets-SWITCH|Switch]]
+* [[Widgets-COLORPICKER|Colorpicker]]
+* [[Widgets-TEXTFIELD|TextField]]
+

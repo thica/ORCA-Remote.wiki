@@ -1,0 +1,14 @@
+[[https://github.com/thica/ORCA-Remote/tree/master/src/wikidoc/images/orca.png]]
+= Script Discover iTach =
+
+The iTach discover script discover iTach Infrared transmitter devices. Not reliable by now.
+
+<div style="overflow:auto; ">
+{| class="wikitable"
+! align="left" | Attribute
+! align="left" | Description
+|-
+|timeout
+|Specifies the timout for discover
+|}</div>
+

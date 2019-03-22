@@ -1,0 +1,12 @@
+[[https://github.com/thica/ORCA-Remote/tree/master/src/wikidoc/images/orca.png]]
+= Tool to write ORCA Wikipedia for GIT=
+
+This (internal) tool writes the Wikipedia rticles to the ORCA GIT Wiki. (dont try it yourself)
+
+The following command line arguments / environment vars can be used to initialize the script settings
+
+--wikiapp: Set the WWW server address for the ORCA Wikipedia (can be passed as ORCAWIKISERVER environment var
+--wikipath: Set the WWW server path for the ORCA Wikipedia (can be passed as ORCAWIKIPATH environment var
+--wikiuser: Set the initialisation username for the ORCA Wikipedia (can be passed as ORCAWIKIUSER environment var
+--wikipassword: Set the initialisation password for the ORCA Wikipedia (can be passed as ORCAWIKIPW environment var
+

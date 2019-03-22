@@ -1,0 +1,17 @@
+[[https://github.com/thica/ORCA-Remote/tree/master/src/wikidoc/images/orca.png]]
+= enabletransmitterpicture =
+Shows the Transmitterpicture. ORCA shows the transmitterpicture by default, if a command if send to an interface. There is no need to call it manually, but you can do so if required.
+
+<div style="overflow:auto; ">
+{| class="wikitable"
+! align="left" | Attribute
+! align="left" | Description
+|-
+|string
+|enabletransmitterpicture
+|}</div>
+A short example:
+----<div style="overflow-x: auto;"><code><nowiki>
+<action name="" string="enabletransmitterpicture" />
+</nowiki></code></div>
+----

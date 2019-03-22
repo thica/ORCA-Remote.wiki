@@ -1,0 +1,17 @@
+[[https://github.com/thica/ORCA-Remote/tree/master/src/wikidoc/images/orca.png]]
+= codeset =
+A helper action for interfaces. If an interface supports codesets, then all codeset actions will be executed by this action. The name is mandantory
+Not for public use!
+<div style="overflow:auto; ">
+{| class="wikitable"
+! align="left" | Attribute
+! align="left" | Description
+|-
+|string
+|codeset
+|}</div>
+A short example:
+----<div style="overflow-x: auto;"><code><nowiki>
+<action string="codeset" name='left' waitforresponse='0' cmd='Shell' params="input keyevent 21" />
+</nowiki></code></div>
+----

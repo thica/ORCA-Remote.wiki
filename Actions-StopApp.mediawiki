@@ -1,0 +1,18 @@
+[[https://github.com/thica/ORCA-Remote/tree/master/src/wikidoc/images/orca.png]]
+= stopapp =
+Quits Orca Remote Application (without Question)
+
+<div style="overflow:auto; ">
+{| class="wikitable"
+! align="left" | Attribute
+! align="left" | Description
+|-
+|string
+|stopapp
+|}</div>
+
+A short example:
+----<div style="overflow-x: auto;"><code><nowiki>
+<action name="Stop ORCA" string="stopapp" />
+</nowiki></code></div>
+----

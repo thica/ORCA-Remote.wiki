@@ -1,0 +1,16 @@
+[[https://github.com/thica/ORCA-Remote/tree/master/src/wikidoc/images/orca.png]]
+= registerscriptgroup =
+Registers a group of scripts.
+
+<div style="overflow:auto; ">
+{| class="wikitable"
+! align="left" | Attribute
+! align="left" | Description
+|-
+|string
+|registerscriptgroup
+|-
+|groupname
+|Name of the group to register (SYSTEM, TOOLS, KEYHANDLER)
+|-
+|}</div>

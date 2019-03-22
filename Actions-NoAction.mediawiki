@@ -1,0 +1,12 @@
+[[https://github.com/thica/ORCA-Remote/tree/master/src/wikidoc/images/orca.png]]
+
+= noaction =
+Doesn't do anything. Helpful for jump labels. This is the default action, if no actionstring is defined
+This action will not modify the error code
+
+<div style="overflow:auto; ">
+{| border=1 class="wikitable"
+! align="left" | string
+|-
+|noaction
+|}</div>

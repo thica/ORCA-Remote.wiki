@@ -1,0 +1,10 @@
+[[https://github.com/thica/ORCA-Remote/tree/master/src/wikidoc/images/orca.png]]
+= Tool to Record Gestures =
+
+This tools add a gesture recorder to ORCA. Will be added to the Tools section of the settings
+<div style="overflow:auto; ">
+{| class="wikitable"
+! align="left" | Attribute
+! align="left" | Description
+|}</div>
+

@@ -1,0 +1,30 @@
+[[https://github.com/thica/ORCA-Remote/tree/master/src/wikidoc/images/orca.png]]
+= FILEBROWSER =
+
+The button widget lets the user select a file or folder
+
+The following attributes are additional attributes to common widget attributes
+<div style="overflow:auto; ">
+{| class="wikitable"
+! align="left" | Attribute
+! align="left" | Description
+|-
+|type
+|fixed: needs to be "FILEBROWSER". Capital letters!
+|-
+|filebrowserfile
+|The startpath / folder which is select first
+|-
+|actioncancel
+|The action, which is called, when the user presses the cancel button
+|-
+|dirselect
+|Boolean flag, (0/1), if the user can select a folder instead of a file
+|}</div>
+
+
+Below you see an example for a filebrowser widget
+----<div style="overflow-x: auto;"><code><nowiki>
+<element name="FileBrowser" type="FILEBROWSER"  dirselect="1" action="Fkt Import_Export" actioncancel="gotosettingspage"/>
+</nowiki></code></div>
+----

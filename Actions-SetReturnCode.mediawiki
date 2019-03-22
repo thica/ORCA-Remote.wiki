@@ -1,0 +1,14 @@
+[[https://github.com/thica/ORCA-Remote/tree/master/src/wikidoc/images/orca.png]]
+
+= setreturncode =
+Set a specific return code
+
+<div style="overflow:auto; ">
+{| border=1 class="wikitable"
+! align="left" | string
+|-
+|setreturncode
+|-
+|code
+|Error code to set
+|}</div>

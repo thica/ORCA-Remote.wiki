@@ -1,0 +1,23 @@
+[[https://github.com/thica/ORCA-Remote/tree/master/src/wikidoc/images/orca.png]]
+
+The ELV MAX definition control radiator thermostats from ELV and IQ3. It uses the cube it transfer commands to the thermostats.
+Remark: Vacation mode is not supportet (Date / Time Picker Widget not available by now)
+Remark: Return of current temperature is not reliable, no clue, why.
+
+Key features:
+* Works for large screen sizes and all orientations
+* Customizable minimum and maximum temperatures
+* Display current temperature, where available
+* Quick Set buttons for eco, target, current and comfort temperatures
+* Autodiscover the cube
+* No logon required
+
+[[https://github.com/thica/ORCA-Remote/blob/master/src/definitions/mediaplayer_template/wikidoc/mediaplayer_template_main_large_landscape.png]]
+
+The main page in large screen and landscape mode
+
+[[https://github.com/thica/ORCA-Remote/blob/master/src/definitions/mediaplayer_template/wikidoc/mediaplayer_template_main_small_landscape.png]]
+
+The main page in small screen and landscape mode
+
+

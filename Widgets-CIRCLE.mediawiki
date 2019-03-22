@@ -1,0 +1,34 @@
+[[https://github.com/thica/ORCA-Remote/tree/master/src/wikidoc/images/orca.png]]
+= Circle =
+The circle widget creates a colored circle or ellipse.
+You could add click/double click and wipe actions as well. Below you see an example for  a circle
+
+The following attributes are additional attributes to common widget attributs
+<div style="overflow:auto; ">
+{| class="wikitable"
+! align="left" | Attribute
+! align="left" | Description
+|-
+|type
+|fixed: needs to be "CIRCLE". Capital letters!
+|-
+|backgroundcolor
+|The background color of the circle in hexedecimal RGBA format. It has to start with a pound sign (eg: #ff00ffff). Please use only low capital chars.
+|-
+|startangle
+|If you dont want to have a full circle, and just want a have a part of the cake, you can set the starting angle of the circle here
+|-
+|stopangle
+|If you dont want to have a full circle, and just want a have a part of the cake, you can set the stopg angle of the circle here
+|-
+|picturenormal
+|Instead of a color, you can use a picture as a circle background, For that, give the picturename here
+|}</div>
+
+Below you see an example for a circle
+----<div style="overflow-x: auto;"><code><nowiki>
+<element name="Colorcicle" type="CIRCLE" posx="center" posy="top" width="%50"  height="of:width:self" backgroundcolor='#000000ff' />
+<element name="Picturecircle" type="CIRCLE" posx="%80" posy="%65" width="%8" height="of:width:self:*1.2" backgroundcolor='#FFFFFFFF' startangle='45' stopangle='120' picturenormal="button round normal"/>
+</nowiki></code></div>
+----
+Note:posx and posy are NOT the center of the circle, thy defines the upper left corner.

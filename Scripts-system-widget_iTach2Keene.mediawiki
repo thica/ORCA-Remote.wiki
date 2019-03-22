@@ -1,0 +1,14 @@
+[[https://github.com/thica/ORCA-Remote/tree/master/src/wikidoc/images/orca.png]]
+= Widget extension for the iTach2Keene converter =
+
+This script provides a further widget, used by the iTech2Keene converter tool
+
+<div style="overflow:auto; ">
+{| class="wikitable"
+! align="left" | Attribute
+! align="left" | Description
+|-
+|cmd_type
+|The requested helper function: Only "Register" od "UnRegister"
+|}</div>
+

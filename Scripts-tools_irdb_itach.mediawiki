@@ -1,0 +1,10 @@
+[[https://github.com/thica/ORCA-Remote/tree/master/src/wikidoc/images/orca.png]]
+= Tool to Record Gestures =
+
+This tool gets codes from the iTAch IRDB Database. You need to be registered for that
+<div style="overflow:auto; ">
+{| class="wikitable"
+! align="left" | Attribute
+! align="left" | Description
+|}</div>
+

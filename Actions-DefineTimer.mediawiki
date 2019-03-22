@@ -1,0 +1,21 @@
+[[https://github.com/thica/ORCA-Remote/tree/master/src/wikidoc/images/orca.png]]
+= definetimer =
+Sets or removes a timer for actions. With a timer, can can perfom actions in intervals. A predefined timer is a timer to update clock widgets.
+This action will modify the error code (0=success, 1=failure)
+
+<div style="overflow:auto; ">
+{| border=1 class="wikitable"
+! align="left" | string
+! align="left" | timername
+! align="left" | interval
+! align="left" | switch
+! align="left" | actionname
+|-
+|definetimer
+|Timer Name (Mandantory)
+|Time Interval in seconds
+|on / off : on to enable/set a timer, off to remove the timer
+|Action to execute by the timer
+|}</div>
+
+If you want to change a timer, ou need to remove the timer and add it with the new settings

@@ -1,0 +1,15 @@
+[[https://github.com/thica/ORCA-Remote/tree/master/src/wikidoc/images/orca.png]]
+= redirect =
+Redirects a xml file to load to a new xml file. Purpose of this action is, to replace elements (standard / Skin / definition) by a customized element
+This action will not modify the error code
+
+<div style="overflow:auto; ">
+{| border=1 class="wikitable"
+! align="left" | string
+! align="left" | from
+! align="left" | to
+|-
+|redirect
+|Full path and filename to the xml file which should be replaced
+|Full path and filename to the replacement file
+|}</div>

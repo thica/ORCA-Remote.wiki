@@ -1,0 +1,36 @@
+[[https://github.com/thica/ORCA-Remote/tree/master/src/wikidoc/images/orca.png]]
+= showquestion =
+This actions open a separate page where the user can answer a question. Can be used to show a popup message as well
+
+<div style="overflow:auto; ">
+{| class="wikitable"
+! align="left" | Attribute
+! align="left" | Description
+|-
+|string
+|showquestion
+|-
+|title
+|Title of the question-popup
+|-
+|message
+|Message for the question bar popup (normally the question)
+|-
+|actionyes
+|Name of the action to called, if the user presses the Yes button
+|-
+|actionno
+|Name of the action to called, if the user presses the No button
+|-
+|dontstopqueue
+|Doesn't stop the queue (if set to any value). As standard, the queue will be stopped until the answer to the question has been given.
+|-
+|close
+|Closes the question popup. Use it only, when you used the dontstopqueue flag
+|}</div>
+
+A short example:
+----<div style="overflow-x: auto;"><code><nowiki>
+<action name="My Qustion" string="showquestion" title="Mytitle" message="MyMessage" actionyes="myYesAction" actionno="myNoAction"/>
+</nowiki></code></div>
+----

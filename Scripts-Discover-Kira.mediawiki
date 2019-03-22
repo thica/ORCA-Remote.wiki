@@ -1,0 +1,14 @@
+[[https://github.com/thica/ORCA-Remote/tree/master/src/wikidoc/images/orca.png]]
+= Script Discover Keene Kira =
+
+The Kira discover script discover Keene Kira Infrared transmitter devices.
+You can filter the discover result by passing the following parameters::
+<div style="overflow:auto; ">
+{| class="wikitable"
+! align="left" | Attribute
+! align="left" | Description
+|-
+|timeout
+|Specifies the timout for discover
+|}</div>
+

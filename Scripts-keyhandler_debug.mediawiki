@@ -1,0 +1,13 @@
+[[https://github.com/thica/ORCA-Remote/tree/master/src/wikidoc/images/orca.png]]
+= Keyhandler for Debugging =
+
+This is a helper script to add debug functions to ORCA on specific keys. Normally not available in the final release
+<div style="overflow:auto; ">
+{| class="wikitable"
+! align="left" | Attribute
+! align="left" | Description
+|-
+|cmd_type
+|The requested helper function: Only "Register" od "UnRegister"
+|}</div>
+

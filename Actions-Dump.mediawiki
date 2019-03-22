@@ -1,0 +1,27 @@
+[[https://github.com/thica/ORCA-Remote/tree/master/src/wikidoc/images/orca.png]]
+
+= dump =
+Dumps various information to the logfile. Useful for debugging.
+This action will not modify the error code
+<div style="overflow:auto; ">
+{| border=1 class="wikitable"
+! align="left" | Attribute
+! align="left" | Description
+|-
+|string
+|dump
+|-
+|type
+|type of information to dump. Could be one of the following keywords
+* pages: Dumps all pagenames
+* queue: Dumps the current queue
+* vars: Dumps all vars
+* actions: Dumps all actions
+* definitionvars: Dumps all defitions vars
+|-
+|filter
+|Filter to apply, just showing elements which CONTAIN the filter token (not for type = queue)
+|-
+|definitionname
+|For type= definitionvars: The definitionvars of the definition with the given name will be dumped. If empty, all definition vars from all definitions will be dumped
+|}</div>

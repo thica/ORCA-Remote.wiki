@@ -1,0 +1,33 @@
+[[https://github.com/thica/ORCA-Remote/tree/master/src/wikidoc/images/orca.png]]
+= runscript =
+Runs a script. Script results will be parsed by the resultparser.
+
+<div style="overflow:auto; ">
+{| class="wikitable"
+! align="left" | Attribute
+! align="left" | Description
+|-
+|string
+|runscript
+|-
+|scriptname
+|Name of the script to run (without path)
+|-
+|commandparameter
+|Parameters to pass to the script, format (json): '{"arg":"value",...}'
+|-
+|getvar
+|Variable name to parse form result
+|-
+|gdestvar
+|Variable name to parse form result
+|-
+|ldestvar
+|Local destination var for parsed result
+|-
+|parseoption
+|Option, how to parse the result (eg store, split,tokenize...)
+|-
+|parsetoken
+|tokenize token to use
+|}</div>

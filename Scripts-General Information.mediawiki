@@ -1,0 +1,34 @@
+[[https://github.com/thica/ORCA-Remote/tree/master/src/wikidoc/images/orca.png]]
+= General information about scripts =
+
+Scripts can add additional functions to ORCA. In a simple view, you call a script by an action, and the script (optional) returns the result. Some scripts are used by ORCA itself, eg. some interfaces uses some discover scripts.
+
+Standard scripts are
+* [[Scripts-Discover-EISCP|Discover EISCP]]
+* [[Scripts-Discover-ELVMAX|Discover ELVMAX]]
+* [[Scripts-Discover-Enigma|Discover Enigma]]
+* [[Scripts-Discover-iTach|Discover Itach]]
+* [[Scripts-Discover-Kira|Discover Kira]]
+* [[Scripts-Discover-UPNP|Discover UPNP]]
+* [[Scripts-helper_enigma|Helper Script Autoconfig Enigma channels]]
+* [[Scripts-helper_hue|Helper Script Evaluate HUE Status]]
+* [[Scripts-keyhandler_debug|Script Key Debugger]]
+* [[Scripts-keyhandler_symbols|Script Key Symbols]]
+* [[Scripts-system_debuglogger|Script System Debuglogger]]
+* [[Scripts-tools_gesturerecorder|Script Tools Gesturerecorder]]
+* [[Scripts-tools_irdb_itach|Script Tools IRDB iTach]]
+* [[Scripts-tools_importexport|Script Tools Import Export]]
+* [[Scripts-tools_repositorymanager|Script Tools Repository Manager]]
+* [[Scripts-tools_wikidoc|Script Tools WikiDoc]]
+* [[Scripts-tools_wikidoc_git|Script Tools WikiDoc for GIT]]
+* [[Scripts-tools_itach2keene|Script Tools iTach2Keene]]
+* [[Scripts-system-widget-gesturereorder|Script Widget Gesturerecorder]]
+* [[Scripts-system-widget_iTach2Keene|Script Widget iTach to Keene converter]]
+
+Scripts have (as a standard) two components:
+
+* The scripts python code, which come from the developer of the scripts
+* A config.ini file, which contains the main parameter for the scripts
+
+To use a script, you need to add an action to your customcommands. Please use the [[Actions-RunScript|runscript]] documentation to understand, how to use scripts.
+

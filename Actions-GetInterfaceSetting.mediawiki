@@ -1,0 +1,28 @@
+[[https://github.com/thica/ORCA-Remote/tree/master/src/wikidoc/images/orca.png]]
+= getinterfacesetting =
+Reads a parameter from the interface.ini file. Important: You can't use this command in the appstart actions.
+<div style="overflow:auto; ">
+{| class="wikitable"
+! align="left" | Attribute
+! align="left" | Description
+|-
+|string
+|getinterfacesetting
+|-
+|interfacename
+|Name of the interface
+|-
+|configname
+|Name of the configuration
+|-
+|varname
+|Name of the variable to get
+|-
+|retvar
+|Destination var
+|}</div>
+A short example:
+----<div style="overflow-x: auto;"><code><nowiki>
+<action name="" string="getinterfacesetting" interfacename="eiscp" configname="myconfig" varname="uHost" retvar="DISCOVERHOST"/>
+</nowiki></code></div>
+----

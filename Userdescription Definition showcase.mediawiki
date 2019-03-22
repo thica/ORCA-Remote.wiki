@@ -1,0 +1,37 @@
+[[https://github.com/thica/ORCA-Remote/tree/master/src/wikidoc/images/orca.png]]
+= Showcase =
+The Showcase definition is an example definition which shows most of the ORCA capabilities. It does not have any remote control functions. This is more for developers to figure out the capabilties of ORCA and how to use them.
+
+[[https://github.com/thica/ORCA-Remote/blob/master/src/definitions/showcase/wikidoc/showcase_main.png]]
+[[https://github.com/thica/ORCA-Remote/blob/master/src/definitions/showcase/wikidoc/showcase_overview.png]]
+[[https://github.com/thica/ORCA-Remote/blob/master/src/definitions/showcase/wikidoc/showcase_slider.png]]
+
+This definition has the following capabilities
+
+<div style="overflow:auto; ">
+{| class="wikitable"
+! align="left" | Capability
+! align="left" | Description
+|-
+|Orientation
+|Landscape Only
+|-
+|Screen Size
+|No optimisation for different screen sizes, best on large screens
+|-
+|Interfaces
+|[[Interfaces-orcavideo|orca_video]] zu show an example video
+|}</div>
+
+= Settings =
+
+This definition has the following settings:
+
+<div style="overflow:auto; ">
+{| class="wikitable"
+! align="left" | Setting
+! align="left" | Description
+|-
+|colorpickercolor
+|The initial color for the [[Widgets-COLORPICKER:colorpicker]] widget
+|}</div>

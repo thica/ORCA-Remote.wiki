@@ -1,0 +1,31 @@
+[[https://github.com/thica/ORCA-Remote/tree/master/src/wikidoc/images/orca.png]]
+= setvar =
+Simple: sets a variable name to a given value. The value can be either a constant or value of another variable
+
+<div style="overflow:auto; ">
+{| class="wikitable"
+! align="left" | Attribute
+! align="left" | Description
+|-
+|string
+|setvar
+|-
+|varname
+|Variable name to change its value
+|-
+|varvalue
+|Value to set
+|-
+|varcontext
+|Optinal:Context of the variable. Makes a variable local to the context
+|}</div>
+
+You can use the short form as well:
+"setvar varname=varvalue"
+
+A short example:
+----<div style="overflow-x: auto;"><code><nowiki>
+<action name="" string="setvar" varname="POWERSTATUS_kodi" varvalue="OFF" />
+<action name="" string="setvar POWERSTATUS_kodi=OFF" />
+</nowiki></code></div>
+----

@@ -1,0 +1,23 @@
+[[https://github.com/thica/ORCA-Remote/tree/master/src/wikidoc/images/orca.png]]
+= SWITCH =
+
+The switch widget action is based on the button widget, so refer the the button widget for further information. The switch widget can only be used for picture buttons, and it toggles the "normal" and the "pressed" pictures. The state of the button will passed to variable you have to provide, and toogles to '0" and '1"
+The following attributes are additional attributes to button widget attributes
+
+<div style="overflow:auto; ">
+{| class="wikitable"
+! align="left" | Attribute
+! align="left" | Description
+|-
+|type
+|fixed: needs to be "SWITCH". Capital letters!
+|-
+|destvar
+|The destination variable , which will be switched on state change. Will be set to "0" or "1"
+|}</div>
+
+Below you see an example for a switch widget
+----<div style="overflow-x: auto;"><code><nowiki>
+<element name="ButtonBiState" type="SWITCH"  posy="%40" height="of:width:self:*0.25" fontsize='%h50' caption='Switch Button' htextalign='center' vtextalign='middle' picturenormal="button wide*" destvar="STATUSBUTTONBISTATE" action="ToggleButtonBiState"/>
+</nowiki></code></div>
+----

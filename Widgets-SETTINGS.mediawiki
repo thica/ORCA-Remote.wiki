@@ -1,0 +1,27 @@
+[[https://github.com/thica/ORCA-Remote/tree/master/src/wikidoc/images/orca.png]]
+= SETTINGS =
+
+The Settings widget shows various settings dialogs. This is a more like internal widget
+
+<div style="overflow:auto; ">
+{| class="wikitable"
+! align="left" | Attribute
+! align="left" | Description
+|-
+|type
+|fixed: needs to be "SETTINGS". Capital letters!
+|-
+|settingstype
+|Type of the setting, could be
+* interface
+* script
+* download
+* orca
+* definition
+|}</div>
+
+Below you see an example for a settings widget
+----<div style="overflow-x: auto;"><code><nowiki>
+<element name='definitionsettings' type='SETTINGS' settingstype='definition' />
+</nowiki></code></div>
+----

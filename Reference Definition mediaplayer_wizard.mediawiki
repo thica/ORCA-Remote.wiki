@@ -1,0 +1,31 @@
+[[https://github.com/thica/ORCA-Remote/tree/master/src/wikidoc/images/orca.png]]
+
+The mediaplayer wizard definition is a helper definition to push mediaplayer wizard templates into the mediaplayer_template definition.
+
+= definitionvars =
+
+This definition uses the following definitionvars:
+
+* "definition_alias_mediaplayer_wizard" : default value = "Mediaplayer Wizard"
+* "definition_alias_mediaplayer_template" : default value = "Mediaplayer"
+* "definition_alias_appfavorites_template" : default value = "App Favorites"
+* "definition_alias_cmdfavorites_template" : default value = "Cmd Favorites"
+* "definition_alias_tvfavorites_template" : default value = "TV Channels"
+* "definition_templatename_mediaplayer_wizard" : default value = "$cookie(Mediaplayer Wizard_mediaplayer_template)"
+* "definition_templatepath_mediaplayer_wizard": default value = "$var(WIZARDTEMPLATESPATH)/mediaplayer wizard"
+
+= Settings =
+
+$dvar(definition_alias_mediaplayer_wizard)_mediaplayer_template
+
+= elements =
+The following elements are defined for use:
+
+No common blocks
+
+= pages =
+The following pages are defined:
+
+= actions =
+The following actions are defined:
+

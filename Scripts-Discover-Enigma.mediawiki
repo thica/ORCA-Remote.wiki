@@ -1,0 +1,16 @@
+[[https://github.com/thica/ORCA-Remote/tree/master/src/wikidoc/images/orca.png]]
+= Script Discover Enigma =
+
+The Enigma discover script discovers Enigma2 Receiver which have the web interface running. The engima have to be powered on and not in deep standby. In fact it get through al IP's from the subnet (1 to 255)
+You can filter the discover result by passing the following parameters::
+<div style="overflow:auto; ">
+{| class="wikitable"
+! align="left" | Attribute
+! align="left" | Description
+|-
+|timeout
+|Specifies the timout for discover
+|}</div>
+
+The Enigma Discovery will not peform a pure IP6 discovery, but will return a valid IPv& address as well (if available)
+

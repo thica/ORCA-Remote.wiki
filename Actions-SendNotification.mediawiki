@@ -1,0 +1,16 @@
+[[https://github.com/thica/ORCA-Remote/tree/master/src/wikidoc/images/orca.png]]
+
+= sendnotification =
+Will send an ORCA internal notification
+This action will not modify the error code
+
+<div style="overflow:auto; ">
+{| border=1 class="wikitable"
+! align="left" | string
+! align="left" | notification
+! align="left" | actionpars
+|-
+|sendnotification
+|notification string to send
+|Optional: Actionpars to be submitted: Format "{'parname1':'varvalue1','parname2':'varvalue2'}"
+|}</div>

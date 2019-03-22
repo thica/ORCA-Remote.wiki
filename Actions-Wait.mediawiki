@@ -1,0 +1,21 @@
+[[https://github.com/thica/ORCA-Remote/tree/master/src/wikidoc/images/orca.png]]
+= wait =
+Waits for a specific time. Helpful for synchronizing remote commands. This is a blocking action. The wait time has to be passed in milliseconds
+You also could use a short form, where the wait time is added directly to the string. eg. string="wait 500"
+
+<div style="overflow:auto; ">
+{| class="wikitable"
+! align="left" | Attribute
+! align="left" | Description
+|-
+|string
+|wait
+|-
+|time
+|Wait time in milliseconds
+|}</div>
+A short example:
+----<div style="overflow-x: auto;"><code><nowiki>
+<action name="wait some time" string="wait" time="500" />
+</nowiki></code></div>
+----

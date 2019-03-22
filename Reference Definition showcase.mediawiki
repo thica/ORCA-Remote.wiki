@@ -1,0 +1,21 @@
+[[https://github.com/thica/ORCA-Remote/tree/master/src/wikidoc/images/orca.png]]
+
+This definition is not designed to use or import it into other definitions. But it might worth to look into the xml files to get an impression how to use the different widgets.
+
+= definitionvars =
+This definition uses the following definitionvars:
+
+No defininition vars
+
+
+= elements =
+The following elements are defined for use:
+
+No common blocks
+
+= pages =
+The following pages are defined:
+
+= actions =
+The following actions are defined:
+

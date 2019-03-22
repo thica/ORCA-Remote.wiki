@@ -1,0 +1,19 @@
+[[https://github.com/thica/ORCA-Remote/tree/master/src/wikidoc/images/orca.png]]
+= Script Discover EISCP =
+
+The EISCP discover script discover ONKYO devices which supports the EISCP protocol.
+You can filter the discover result by passing the following parameters::
+<div style="overflow:auto; ">
+{| class="wikitable"
+! align="left" | Attribute
+! align="left" | Description
+|-
+|models
+|Discover only specific Onkyo models
+|-
+|timeout
+|Specifies the timout for discover
+|}</div>
+
+Blank options will not be used.
+

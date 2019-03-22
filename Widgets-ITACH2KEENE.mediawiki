@@ -1,0 +1,21 @@
+[[https://github.com/thica/ORCA-Remote/tree/master/src/wikidoc/images/orca.png]]
+= ITACH2KEENE =
+
+The ITach2Keene widget converts ITach IR Codes to Keene Kira IR Codes. This is a more like internal widget
+
+There are no further attributes to the common widget attributes
+
+<div style="overflow:auto; ">
+{| class="wikitable"
+! align="left" | Attribute
+! align="left" | Description
+|-
+|type
+|fixed: needs to be "ITACH2KEENE". Capital letters!
+|}</div>
+
+Below you see an example for a ITAch2Keene widget
+----<div style="overflow-x: auto;"><code><nowiki>
+<element name='ITACH2KEENE' type='ITACH2KEENE' posx="center" posy="middle" width="%90" height="%90" backgroundcolor='#454545ff' />
+</nowiki></code></div>
+----
