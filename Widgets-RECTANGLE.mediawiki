@@ -1,4 +1,4 @@
-[[https://github.com/thica/ORCA-Remote/tree/master/src/wikidoc/images/orca.png]]
+[[https://github.com/thica/ORCA-Remote/blob/master/src/wikidoc/images/orca.png]]
 = RECTANGLE =
 The rectangle widget creates a colored rectangle. You could add click/double click and wipe actions as well.
 There are only a few attributes for the rectangle widget.
@@ -17,7 +17,8 @@ The following attributes are additional attributes to common widget attributes
 |}</div>
 
 Below you see an example for a rectangle
-----<div style="overflow-x: auto;"><code><nowiki>
+<div style="overflow-x: auto;"
+```xml
 <element name="Rectangle 1" type="RECTANGLE" posx="%70" posy="%10" width="%8" height="of:width:self:*1.2"  backgroundcolor='#00FF0040' />
-</nowiki></code></div>
-----
+```
+</div>

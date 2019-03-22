@@ -1,4 +1,4 @@
-[[https://github.com/thica/ORCA-Remote/tree/master/src/wikidoc/images/orca.png]]
+[[https://github.com/thica/ORCA-Remote/blob/master/src/wikidoc/images/orca.png]]
 = showinputfield =
 This action opens a seperate page where the user can input text using the default keyboard. This could be the system software keyboard, an Orca software keyboard or a hardware keyboard. You can specify this in the settings dialog. The result of the input (the string entered) will be stored in a given variable name for usage in other functions.
 It is recommended to used the "TEXTINPUT" widget for user input, instead of calling this action directly
@@ -15,7 +15,8 @@ It is recommended to used the "TEXTINPUT" widget for user input, instead of call
 |destination varname for the input
 |}</div>
 A short example:
-----<div style="overflow-x: auto;"><code><nowiki>
+<div style="overflow-x: auto;"
+```xml
 <action name="Opens a input popup" string="showinputfield" varname="myinput" />
-</nowiki></code></div>
-----
+```
+</div>

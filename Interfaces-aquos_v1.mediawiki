@@ -1,4 +1,4 @@
-[[https://github.com/thica/ORCA-Remote/tree/master/src/wikidoc/images/orca.png]]
+[[https://github.com/thica/ORCA-Remote/blob/master/src/wikidoc/images/orca.png]]
 = aquos_v1 =
 The aquos_v1 interface sends commands to an Sahrp Aquos TV (Non EU Models) by LAN. . This is a bi-directional interface, which means, that the interface can read information.
 The interface supports several actions/commands, so codesets files are required. The interface does not support discover of of devices by uPnP.
@@ -36,7 +36,8 @@ You need to define the codeset filename, which contains the command set for your
 
 A  codeset file could look like that (shortened version):
 
-----<div style="overflow-x: auto;"><code><nowiki>
+<div style="overflow-x: auto;"
+```xml
 <?xml version="1.0" encoding="UTF-8"?>
 <codeset>
 <action name="power_toggle" >
@@ -48,8 +49,8 @@ A  codeset file could look like that (shortened version):
 <action string="codeset" name="up"                       type="string"  cmd="RCKY41  " />
 <action string="codeset" name="down"                     type="string"  cmd="RCKY42  " />
 </codeset>
-</nowiki></code></div>
-----
+```
+</div>
 
 {| class="wikitable"
 ! align="left" | Attribute

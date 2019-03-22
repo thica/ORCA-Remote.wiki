@@ -1,4 +1,4 @@
-[[https://github.com/thica/ORCA-Remote/tree/master/src/wikidoc/images/orca.png]]
+[[https://github.com/thica/ORCA-Remote/blob/master/src/wikidoc/images/orca.png]]
 
 This definition controls ONKYO AVR receiver using the ONKYO EISCP network protocol. It autodetects your receiver on the network and pulls most information from it to initialize the definition. Will work for network enabled receiver only.
 

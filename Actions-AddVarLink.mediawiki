@@ -1,4 +1,4 @@
-[[https://github.com/thica/ORCA-Remote/tree/master/src/wikidoc/images/orca.png]]
+[[https://github.com/thica/ORCA-Remote/blob/master/src/wikidoc/images/orca.png]]
 = addvarlink =
 Defines an action to execute, if a specific variable will be changed
 
@@ -33,8 +33,9 @@ can be
 |deletes the varlink if set to anything not empty
 |}</div>
 A short example:
-----<div style="overflow-x: auto;"><code><nowiki>
+<div style="overflow-x: auto;"
+```xml
 <action name="" string="addvarlink" varname="ENDLESSKNOB_direction" linktype="widget" widgetname="Knob Endless Textdirection" />
 <action name="" string="addvarlink" varname="$dvar(definition_alias_mediaplayer_template)_CMD_NUMBERPADBUTTON[11]"  linktype="action" parameters='{"string":"setwidgetattribut","widgetname":"Button Number +@Page_Device_$dvar(definition_alias_mediaplayer_template)","attributename":"action","attributevalue":"$var($dvar(definition_alias_mediaplayer_template)_CMD_NUMBERPADBUTTON[11])"}' />
-</nowiki></code></div>
-----
+```
+</div>

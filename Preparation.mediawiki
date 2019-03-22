@@ -1,4 +1,4 @@
-[[https://github.com/thica/ORCA-Remote/tree/master/src/wikidoc/images/orca.png]]
+[[https://github.com/thica/ORCA-Remote/blob/master/src/wikidoc/images/orca.png]]
 
 ORCA can be either used with preconfigured definitions, or you can create your own definition which fits to your needs. For the preconfigured definitions, you can download them easily from ORCA using the settings->Online resources page.
 

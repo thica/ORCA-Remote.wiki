@@ -1,4 +1,4 @@
-[[https://github.com/thica/ORCA-Remote/tree/master/src/wikidoc/images/orca.png]]
+[[https://github.com/thica/ORCA-Remote/blob/master/src/wikidoc/images/orca.png]]
 = showquestion =
 This actions open a separate page where the user can answer a question. Can be used to show a popup message as well
 
@@ -30,7 +30,8 @@ This actions open a separate page where the user can answer a question. Can be u
 |}</div>
 
 A short example:
-----<div style="overflow-x: auto;"><code><nowiki>
+<div style="overflow-x: auto;"
+```xml
 <action name="My Qustion" string="showquestion" title="Mytitle" message="MyMessage" actionyes="myYesAction" actionno="myNoAction"/>
-</nowiki></code></div>
-----
+```
+</div>

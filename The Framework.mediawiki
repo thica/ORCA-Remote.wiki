@@ -1,4 +1,4 @@
-[[https://github.com/thica/ORCA-Remote/tree/master/src/wikidoc/images/orca.png]]
+[[https://github.com/thica/ORCA-Remote/blob/master/src/wikidoc/images/orca.png]]
 Orca is witten in [http://www.python.org/ Python]. Python is an interpreter language, so the sources will not be compiled.  You do not need a compiler and you do not need a developmnet environment. Using PyCharm as an IDE is helpful, but not mandantory. A simple text editir will do the job as well.
 
 Orca is based on the [http://kivy.org/#home Kivy] framework. Kivy is a portable framework for developing mobile applications using python. Currently kivy is supporting the following Operating Systems:

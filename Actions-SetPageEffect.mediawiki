@@ -1,4 +1,4 @@
-[[https://github.com/thica/ORCA-Remote/tree/master/src/wikidoc/images/orca.png]]
+[[https://github.com/thica/ORCA-Remote/blob/master/src/wikidoc/images/orca.png]]
 = setpageeffect =
 With this action, you can set, how a page is displayed. This is a global parameter, which is active for all showpage actions, until it will be defined again. For some page effects like 'slide', you can set the direction, from where he new page should be shown. This is a global parameter, which is active for all showpage actions, until it will be defined again.
 Please play around with the page effects to get a visual expression of the effect. Find examples in the "showcase" definition
@@ -30,7 +30,8 @@ Please play around with the page effects to get a visual expression of the effec
 |}</div>
 
 A short example:
-----<div style="overflow-x: auto;"><code><nowiki>
+<div style="overflow-x: auto;"
+```xml
 <action name="Set effect page" string="setpageeffect" effect="side" direction="left"/>
-</nowiki></code></div>
-----
+```
+</div>

@@ -1,4 +1,4 @@
-[[https://github.com/thica/ORCA-Remote/tree/master/src/wikidoc/images/orca.png]]
+[[https://github.com/thica/ORCA-Remote/blob/master/src/wikidoc/images/orca.png]]
 = GESTURERECORDER =
 
 The GestureRecorder widget lets the user record gestures. This is a more like internal widget
@@ -15,7 +15,8 @@ There are no further attributes to the common widget attributes
 |}</div>
 
 Below you see an example for a gesturerecorder widget
-----<div style="overflow-x: auto;"><code><nowiki>
+<div style="overflow-x: auto;"
+```xml
 <element name='GestureRecorder' type='GESTURERECORDER' posx="center" posy="middle" width="%90" height="%90" backgroundcolor='#454545ff' />
-</nowiki></code></div>
-----
+```
+</div>

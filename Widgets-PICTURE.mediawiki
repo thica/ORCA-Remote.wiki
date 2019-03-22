@@ -1,4 +1,4 @@
-[[https://github.com/thica/ORCA-Remote/tree/master/src/wikidoc/images/orca.png]]
+[[https://github.com/thica/ORCA-Remote/blob/master/src/wikidoc/images/orca.png]]
 = Picture =
 The picture widget enables you to place a picture on you page
 Pictures will be scaled, if they do not fit to the width and heigth attributes. You need to provide the width and height attributes
@@ -18,7 +18,8 @@ There are only a few additional attributes to the common widget attributs
 |}</div>
 
 Below you see an example for a picture widget
-----<div style="overflow-x: auto;"><code><nowiki>
+<div style="overflow-x: auto;"
+```xml
 <element name='Picture BULB Lumi ON' type='PICTURE' posx='center' posy='top' height='of:width:self:*1.4' picturenormal='bulb on' enabled='0'/>
-</nowiki></code></div>
-----
+```
+</div>

@@ -1,4 +1,4 @@
-[[https://github.com/thica/ORCA-Remote/tree/master/src/wikidoc/images/orca.png]]
+[[https://github.com/thica/ORCA-Remote/blob/master/src/wikidoc/images/orca.png]]
 = Circle =
 The circle widget creates a colored circle or ellipse.
 You could add click/double click and wipe actions as well. Below you see an example for  a circle
@@ -26,9 +26,10 @@ The following attributes are additional attributes to common widget attributs
 |}</div>
 
 Below you see an example for a circle
-----<div style="overflow-x: auto;"><code><nowiki>
+<div style="overflow-x: auto;"
+```xml
 <element name="Colorcicle" type="CIRCLE" posx="center" posy="top" width="%50"  height="of:width:self" backgroundcolor='#000000ff' />
 <element name="Picturecircle" type="CIRCLE" posx="%80" posy="%65" width="%8" height="of:width:self:*1.2" backgroundcolor='#FFFFFFFF' startangle='45' stopangle='120' picturenormal="button round normal"/>
-</nowiki></code></div>
-----
+```
+</div>
 Note:posx and posy are NOT the center of the circle, thy defines the upper left corner.

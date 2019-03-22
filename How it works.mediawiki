@@ -1,4 +1,4 @@
-[[https://github.com/thica/ORCA-Remote/tree/master/src/wikidoc/images/orca.png]]
+[[https://github.com/thica/ORCA-Remote/blob/master/src/wikidoc/images/orca.png]]
 
 You should understand some principles about the way ORCA works, before you start creating your remote control definition.
 
@@ -36,7 +36,8 @@ You can find the config.ini file under [orca_root]\definitions\[your definition 
 
 Codesets are used by interfaces. A codeset file translates ORCA commands and actions to interface commands. EG: the ORCA 'stop' command will be translated to the specific Infra Red command which fits to your TV. Codesets are specific to an interface. An interface can use several codesets, and a codeset  can be used several times by the same interface. Codeset files should be xml files (but it is up to the interface developer, which format to use). Refer to the documentation for each interface, how the codeset file is stuctured. See below an (shortend) example for codeset file to control XBMC using json:
 
-----<div style="overflow-x: auto;"><code><nowiki>
+<div style="overflow-x: auto;"
+```xml
 <?xml version="1.0" encoding="UTF-8"?>
 <codeset>
 <code action='*'                  cmd=''/>
@@ -53,8 +54,8 @@ Codesets are used by interfaces. A codeset file translates ORCA commands and act
 <code action='closeapp'           cmd='{"jsonrpc":"2.0","method":"Application.Quit"}'/>
 <code action='getplayerid'        cmd='{"jsonrpc":"2.0","method":"Player.GetActivePlayers"}' ldestvar='playerid' getvar='result,playerid'/>
 <code action='getmutestatus'      cmd='{"jsonrpc":"2.0","method":"Application.GetProperties","params": { "properties": [ "muted" ] },  "id":1}' ldestvar='mutestatus' getvar='result,muted'/>
-</codeset></nowiki></code></div>
-----
+</codeset>```
+</div>
 
 Not every interface needs codesets. As an example: The "Wake on Lan" interface supports only one command, so the interface does not need a codeset file.
 

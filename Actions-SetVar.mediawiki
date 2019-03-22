@@ -1,4 +1,4 @@
-[[https://github.com/thica/ORCA-Remote/tree/master/src/wikidoc/images/orca.png]]
+[[https://github.com/thica/ORCA-Remote/blob/master/src/wikidoc/images/orca.png]]
 = setvar =
 Simple: sets a variable name to a given value. The value can be either a constant or value of another variable
 
@@ -24,8 +24,9 @@ You can use the short form as well:
 "setvar varname=varvalue"
 
 A short example:
-----<div style="overflow-x: auto;"><code><nowiki>
+<div style="overflow-x: auto;"
+```xml
 <action name="" string="setvar" varname="POWERSTATUS_kodi" varvalue="OFF" />
 <action name="" string="setvar POWERSTATUS_kodi=OFF" />
-</nowiki></code></div>
-----
+```
+</div>

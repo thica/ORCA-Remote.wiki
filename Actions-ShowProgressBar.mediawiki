@@ -1,4 +1,4 @@
-[[https://github.com/thica/ORCA-Remote/tree/master/src/wikidoc/images/orca.png]]
+[[https://github.com/thica/ORCA-Remote/blob/master/src/wikidoc/images/orca.png]]
 = showprogressbar =
 Shows a progressar popup, updates the progressbar value & bar or closes a progressbar popup
 * If title and message are given, it creates a new progressbar.
@@ -28,7 +28,8 @@ Shows a progressar popup, updates the progressbar value & bar or closes a progre
 
 If title is empty, message is empty and current is 0, the the progressbar will be closed
 A short example:
-----<div style="overflow-x: auto;"><code><nowiki>
+<div style="overflow-x: auto;"
+```xml
 <action name="Show the popup" string="showprogressbar" title="My Title" message="My Message" max="100" />
-</nowiki></code></div>
-----
+```
+</div>

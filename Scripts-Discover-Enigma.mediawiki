@@ -1,4 +1,4 @@
-[[https://github.com/thica/ORCA-Remote/tree/master/src/wikidoc/images/orca.png]]
+[[https://github.com/thica/ORCA-Remote/blob/master/src/wikidoc/images/orca.png]]
 = Script Discover Enigma =
 
 The Enigma discover script discovers Enigma2 Receiver which have the web interface running. The engima have to be powered on and not in deep standby. In fact it get through al IP's from the subnet (1 to 255)

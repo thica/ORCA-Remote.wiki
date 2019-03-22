@@ -1,4 +1,4 @@
-[[https://github.com/thica/ORCA-Remote/tree/master/src/wikidoc/images/orca.png]]
+[[https://github.com/thica/ORCA-Remote/blob/master/src/wikidoc/images/orca.png]]
 = ir_on_android =
 The IR On Android interface suports the integreted IR transmitter on Android devices. As all infrared based devices, it supports CCF based codesets
 The ADB interface sends commands to an Android device using the adb interface by LAN. Control by USB cable is not supported. This is a bi-directional interface, which means, that the interface can read information.
@@ -60,7 +60,8 @@ You need to define the codeset filename, which contains the command set for your
 
 A codeset file could look like that (shortened version):
 
-----<div style="overflow-x: auto;"><code><nowiki>
+<div style="overflow-x: auto;"
+```xml
 <?xml version='1.0' encoding='UTF-8'?>
 <!-- Translates Orca Actions to Interface Commands action = Orca Action String -->
 <codeset>
@@ -69,8 +70,8 @@ A codeset file could look like that (shortened version):
 <!-- KEYCODE_DPAD_XXXX -->
 <action string="codeset" name='left' waitforresponse='0' cmd='Shell' params="input keyevent 21" />
 </codeset>
-</nowiki></code></div>
-----
+```
+</div>
 
 {| class="wikitable"
 ! align="left" | Attribute

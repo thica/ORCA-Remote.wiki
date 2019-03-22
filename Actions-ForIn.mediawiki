@@ -1,4 +1,4 @@
-[[https://github.com/thica/ORCA-Remote/tree/master/src/wikidoc/images/orca.png]]
+[[https://github.com/thica/ORCA-Remote/blob/master/src/wikidoc/images/orca.png]]
 
 = ForIn =
 Loops through an array of custom vars
@@ -27,10 +27,11 @@ Loops through an array of custom vars
 |Break Var to exit the loop, set to 1 to exit the forin loop
 |}</div>
 A short example:
-----<div style="overflow-x: auto;"><code><nowiki>
+<div style="overflow-x: auto;"
+```xml
 <action name="loop through vars" string="forin" varname="myarray[]" dstvarname="elementname" level="1" actionname="fkt dosomething"/>
-</nowiki></code></div>
-----
+```
+</div>
 
 Given, you have the following var array
 
@@ -46,10 +47,11 @@ elementname_var      = "myarray[1]"
 elementname_varcore  = "myarray"
 elementname_index    = "1"
 
-----<div style="overflow-x: auto;"><code><nowiki>
+<div style="overflow-x: auto;"
+```xml
 <action name="loop through vars" string="forin" varname="myarray[1]_subelement[]" dstvarname="elementname" level="2" actionname="fkt dosomething"/>
-</nowiki></code></div>
-----
+```
+</div>
 
 Given, you have the following var array
 

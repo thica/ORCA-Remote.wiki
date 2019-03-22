@@ -1,4 +1,4 @@
-[[https://github.com/thica/ORCA-Remote/tree/master/src/wikidoc/images/orca.png]]
+[[https://github.com/thica/ORCA-Remote/blob/master/src/wikidoc/images/orca.png]]
 = SETTINGS =
 
 The Settings widget shows various settings dialogs. This is a more like internal widget
@@ -21,7 +21,8 @@ The Settings widget shows various settings dialogs. This is a more like internal
 |}</div>
 
 Below you see an example for a settings widget
-----<div style="overflow-x: auto;"><code><nowiki>
+<div style="overflow-x: auto;"
+```xml
 <element name='definitionsettings' type='SETTINGS' settingstype='definition' />
-</nowiki></code></div>
-----
+```
+</div>

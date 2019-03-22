@@ -1,4 +1,4 @@
-[[https://github.com/thica/ORCA-Remote/tree/master/src/wikidoc/images/orca.png]]
+[[https://github.com/thica/ORCA-Remote/blob/master/src/wikidoc/images/orca.png]]
 = waitforconnectivity =
 Shows an dialog to wait, until network connectivity  is etablished. This will be called on android as part of the standard actions, on resume
 This action will not modify the error code

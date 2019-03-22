@@ -1,4 +1,4 @@
-[[https://github.com/thica/ORCA-Remote/tree/master/src/wikidoc/images/orca.png]]
+[[https://github.com/thica/ORCA-Remote/blob/master/src/wikidoc/images/orca.png]]
 = Orca Video =
 The Orca Video interface provides a control interface to play videos and streams. As the interface itself does not have any capabilities to render videos (this will be done by the framework), it defines, which content will be displayed at which (video) widget.
 
