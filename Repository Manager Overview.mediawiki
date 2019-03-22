@@ -1,4 +1,4 @@
-[[https://github.com/thica/ORCA-Remote/blob/master/src/wikidoc/images/orca.png]]
+[[https://github.com/thica/ORCA-Remote/blob/master/src/wikidoc/images/orca.png]]
 The repository manager is a convenient interface for user, to add further resources to ORCA without the need to copy them manually to the device
 The core features are:
 * Full access to online repositories

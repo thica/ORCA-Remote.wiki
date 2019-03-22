@@ -1,4 +1,4 @@
-[[https://github.com/thica/ORCA-Remote/blob/master/src/wikidoc/images/orca.png]]
+[[https://github.com/thica/ORCA-Remote/blob/master/src/wikidoc/images/orca.png]]
 
 This definition is not designed to use or import it into other definitions. But it might worth to look into the xml files to get an impression how to use the different widgets.
 

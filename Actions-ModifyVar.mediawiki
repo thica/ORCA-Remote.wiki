@@ -1,4 +1,4 @@
-[[https://github.com/thica/ORCA-Remote/blob/master/src/wikidoc/images/orca.png]]
+[[https://github.com/thica/ORCA-Remote/blob/master/src/wikidoc/images/orca.png]]
 = modifyvar =
 Modifies an existing variable. This is an inplace modification, so the given variable will be changed: a=fkt(a). If you need something like a=fkt(b), you need to copy the variable using setvar prior using this functions.
 "Increase" and "decrease" works on  numeric variables only. "Invert" works on numeric (0/1) or on string variables (True/False).
@@ -143,8 +143,8 @@ e.g.: "(int)FFFF00{0:0>2x}"
 |}</div>
 
 A short example:
-<div style="overflow-x: auto;"
+<div style="overflow-x: auto;">
 ```xml
 <action name="" string="modifyvar" varname="DIMVALUE" operator="divide" parameter1="6.25"/>
-```
+```
 </div>

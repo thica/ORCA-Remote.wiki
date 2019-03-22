@@ -1,4 +1,4 @@
-[[https://github.com/thica/ORCA-Remote/blob/master/src/wikidoc/images/orca.png]]
+[[https://github.com/thica/ORCA-Remote/blob/master/src/wikidoc/images/orca.png]]
 = Tool to write ORCA Wikipedia for GIT=
 
 This (internal) tool writes the Wikipedia rticles to the ORCA GIT Wiki. (dont try it yourself)

@@ -1,4 +1,4 @@
-[[https://github.com/thica/ORCA-Remote/blob/master/src/wikidoc/images/orca.png]]
+[[https://github.com/thica/ORCA-Remote/blob/master/src/wikidoc/images/orca.png]]
 = loadelement =
 Loads a given xml element at runtime. Helpful to adjust pages based on given conditions. Needs to happen, before the page has been initalized.
 Experimental: Loading (not replacing) is supported after page intialisizing as well
@@ -27,9 +27,9 @@ Experimental: Loading (not replacing) is supported after page intialisizing as w
 |If given, the loaded element will use size and prosition of the element with this name. Only the first element of the included xml element will be used. The original widet will be removed.
 |}</div>
 A short example:
-<div style="overflow-x: auto;"
+<div style="overflow-x: auto;">
 ```xml
 <action name="Add Topline" string="loadelement" filename="$var(STANDARDELEMENTSPATH)/block_topline.xml" pagename="Page_Device_Page_Device_$dvar(definition_alias_mediaplayer_template)_Net" />
 <action name="replace one of the buttons with the back button Button" string="loadelement" filename="$var(DEFINITIONPATH)/block_returntofiretv.xml" pagename="Page_Device_$dvar(definition_alias_mediaplayer_kodi)" widgetname="Button Power On"/>
-```
+```
 </div>

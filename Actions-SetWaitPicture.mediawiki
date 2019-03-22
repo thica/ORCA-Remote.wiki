@@ -1,4 +1,4 @@
-[[https://github.com/thica/ORCA-Remote/blob/master/src/wikidoc/images/orca.png]]
+[[https://github.com/thica/ORCA-Remote/blob/master/src/wikidoc/images/orca.png]]
 = setwaitpicture =
 Sets the picture to activated while an internal step blocks the app (eg. Creation of a page). Good for indicating a wait status. It will be set as default in the appstart actions, so it will be used as a default for all pages. Otherwise you can set it for each page individually by setting it in the pagestartactions, or even change it as part of a button action.
 
@@ -14,8 +14,8 @@ Sets the picture to activated while an internal step blocks the app (eg. Creatio
 |Name of the picture to show
 |}</div>
 A short example:
-<div style="overflow-x: auto;"
+<div style="overflow-x: auto;">
 ```xml
 <action name="" string="setwaitpicture" picturename="Picture Wait" />
-```
+```
 </div>

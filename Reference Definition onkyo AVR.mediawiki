@@ -1,4 +1,4 @@
-[[https://github.com/thica/ORCA-Remote/blob/master/src/wikidoc/images/orca.png]]
+[[https://github.com/thica/ORCA-Remote/blob/master/src/wikidoc/images/orca.png]]
 
 This definition controls ONKYO AVR receiver using the ONKYO EISCP network protocol. It uses the mediaplayer_template definition but is not integrated into the mediaplayer_wizard framework.
 
@@ -40,7 +40,7 @@ The settings from the mediaplayer_template. The appfavorites, cmdfavorites, tvfa
 
 You can import the definition by using the following syntax in your definition.xml
 
-<div style="overflow-x: auto;"
+<div style="overflow-x: auto;">
 ```xml
 
 <def_parameter>
@@ -65,7 +65,7 @@ definitionvars  ='{"definition_alias_onkyoavr":                           "$dvar
 "definition_alias_tvfavorites_template":               "$dvar(definition_alias_tvfavorites_unused)"}'>onkyo AVR</definition>
 </definitionimports>
 
-```
+```
 </div>
 
 = Elements =

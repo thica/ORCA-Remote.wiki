@@ -1,4 +1,4 @@
-[[https://github.com/thica/ORCA-Remote/blob/master/src/wikidoc/images/orca.png]]
+[[https://github.com/thica/ORCA-Remote/blob/master/src/wikidoc/images/orca.png]]
 = saveinterfacesetting =
 Write a parameter into the interface.ini. Important: You can't use this command in the appstart actions and you should set them before the interface is used. The definition start actions is a good place for this action
 <div style="overflow:auto; ">
@@ -22,8 +22,8 @@ Write a parameter into the interface.ini. Important: You can't use this command 
 |Value of the variable
 |}</div>
 A short example:
-<div style="overflow-x: auto;"
+<div style="overflow-x: auto;">
 ```xml
 <action name="save var" string="saveinterfacesetting" interfacename="Keene_Kira" configname="mycomfigname" varname="host" varvalue="192.168.1.31"/>
-```
+```
 </div>

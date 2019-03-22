@@ -1,4 +1,4 @@
-[[https://github.com/thica/ORCA-Remote/blob/master/src/wikidoc/images/orca.png]]
+[[https://github.com/thica/ORCA-Remote/blob/master/src/wikidoc/images/orca.png]]
 = General information about scripts =
 
 Scripts can add additional functions to ORCA. In a simple view, you call a script by an action, and the script (optional) returns the result. Some scripts are used by ORCA itself, eg. some interfaces uses some discover scripts.

@@ -1,4 +1,4 @@
-[[https://github.com/thica/ORCA-Remote/blob/master/src/wikidoc/images/orca.png]]
+[[https://github.com/thica/ORCA-Remote/blob/master/src/wikidoc/images/orca.png]]
 = Language files =
 
 Orca supports string constants in several languages. Primary language is english. A set a predefined constants is delivered with Orca. Regional settings will be will be supported in future as well.
@@ -14,7 +14,7 @@ You should not edit these files, as they will be replaced on each update. If a s
 
 A strings.xml file will like like this:
 
-<div style="overflow-x: auto;"
+<div style="overflow-x: auto;">
 ```xml
 <?xml version="1.0" encoding="ISO-8859-1" standalone="yes"?>
 <strings>
@@ -90,7 +90,7 @@ A strings.xml file will like like this:
 <string id="501">Initialisation</string>
 <string id="502">Language</string>
 .......
-```
+```
 </div>
 
 
@@ -106,7 +106,7 @@ You can add or replace string constants as part of your definition file, if you 
 
 The langinfo.xml file defines some regional settings. Reserved for future extensions
 
-<div style="overflow-x: auto;"
+<div style="overflow-x: auto;">
 ```xml
 <?xml version="1.0" encoding="UTF-8" standalone="yes"?>
 <language locale="en">
@@ -145,6 +145,6 @@ The langinfo.xml file defines some regional settings. Reserved for future extens
 </regions>
 
 </language>
-```
+```
 </div>
 

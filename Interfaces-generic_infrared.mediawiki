@@ -1,3 +1,3 @@
-[[https://github.com/thica/ORCA-Remote/blob/master/src/wikidoc/images/orca.png]]
+[[https://github.com/thica/ORCA-Remote/blob/master/src/wikidoc/images/orca.png]]
 = generic infrared =
 This a foundation class for all infrared based classes. It's not for direct use.

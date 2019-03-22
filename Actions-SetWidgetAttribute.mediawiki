@@ -1,4 +1,4 @@
-[[https://github.com/thica/ORCA-Remote/blob/master/src/wikidoc/images/orca.png]]
+[[https://github.com/thica/ORCA-Remote/blob/master/src/wikidoc/images/orca.png]]
 = setwidgetattribute =
 Sets / changes some attributes of a TEXTFIELD , BUTTON, PICTURE, RECTANGLE, CIRCLE widget.
 
@@ -50,8 +50,8 @@ Sets / changes some attributes of a TEXTFIELD , BUTTON, PICTURE, RECTANGLE, CIRC
 |Dont raise an error if widget is missing
 |}</div>
 A short example:
-<div style="overflow-x: auto;"
+<div style="overflow-x: auto;">
 ```xml
 <action name="wait some time" string="wait" time="500" />
-```
+```
 </div>

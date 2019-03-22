@@ -1,4 +1,4 @@
-[[https://github.com/thica/ORCA-Remote/blob/master/src/wikidoc/images/orca.png]]
+[[https://github.com/thica/ORCA-Remote/blob/master/src/wikidoc/images/orca.png]]
 = TEXTINPUT =
 
 The textinput widget enable you to place a widget, where a user can input a free text. If it receives the focus, an input page with an virtual keyboard will be shown.
@@ -21,8 +21,8 @@ The following attributes are additional to these attributes
 |}</div>
 
 Below you see an example for a textinput widget
-<div style="overflow-x: auto;"
+<div style="overflow-x: auto;">
 ```xml
 <element name='Inputfield' type='TEXTINPUT' posx='center' posy='%97' height='%70' width='%95'  fontsize='%h80' vtextalign='bottom' htextalign='left' destvar='inputstring' action='Send String' picturenormal='none' />
-```
+```
 </div>

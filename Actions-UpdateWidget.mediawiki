@@ -1,4 +1,4 @@
-[[https://github.com/thica/ORCA-Remote/blob/master/src/wikidoc/images/orca.png]]
+[[https://github.com/thica/ORCA-Remote/blob/master/src/wikidoc/images/orca.png]]
 = updatewidget =
 Updates the widget. For BUTTONs and TEXTFIELDs the caption is updated. Usefull, if the caption is bound to a variable. For KNOBs  this is the data value, bound to the KNOBs. The knob turns into the updated value of the variable.
 There are two special , reserved widgetnames:
@@ -33,8 +33,8 @@ e.g.: *@* updates all widgets on all pages
 |Dont raise an error if widget is missing
 |}</div>
 A short example:
-<div style="overflow-x: auto;"
+<div style="overflow-x: auto;">
 ```xml
 <action name="update wait message" string="updatewidget" widgetname="Message Wait@Page_Wait_For_Device" />
-```
+```
 </div>

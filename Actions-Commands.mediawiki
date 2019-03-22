@@ -1,4 +1,4 @@
-[[https://github.com/thica/ORCA-Remote/blob/master/src/wikidoc/images/orca.png]]
+[[https://github.com/thica/ORCA-Remote/blob/master/src/wikidoc/images/orca.png]]
 
 = Action parameter =
 You can specify several parameter for actions:
@@ -51,13 +51,13 @@ For single line actions, the name parameter is mandantory, otherwise you cannot 
 
 Multiline actions are a set of actions. They are similar to macros. An example could look like this.
 
-<div style="overflow-x: auto;"
+<div style="overflow-x: auto;">
 ```xml
 <action name="FKT SwitchOn $dvar(definition_alias_enigma2)">
 <!-- Original wakeup will be valled first by default, so we just add the second stuff-->
 <action name="Call Web PowerOn (even if fails)" string="sendcommand" commandname="power_on"  interface="$var($dvar(definition_alias_enigma2)_INTERFACE_MAIN)" configname="$var($dvar(definition_devicename_enigma2)_CONFIGNAME_MAIN)" condition="$var(POWERSTATUS_$dvar(definition_devicename_enigma2))==OFF"   />
 </action>
-```
+```
 </div>
 
 
@@ -98,18 +98,18 @@ For variables, which presents a number
 
 All variables will be compared as strings! An example could look like this:
 
-<div style="overflow-x: auto;"
+<div style="overflow-x: auto;">
 ```xml
 <action string='sendcommand' par1='power_toggle' conditionchecktype='==' conditionvar='$var(POWERSTATUS_TV)' conditionvalue='ON' />
-```
+```
 </div>
 
 or
 
-<div style="overflow-x: auto;"
+<div style="overflow-x: auto;">
 ```xml
 <action string='sendcommand' par1='power_toggle' condition='$var(POWERSTATUS_TV)==ON' />
-```
+```
 </div>
 
 = Action Types =

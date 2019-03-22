@@ -1,4 +1,4 @@
-[[https://github.com/thica/ORCA-Remote/blob/master/src/wikidoc/images/orca.png]]
+[[https://github.com/thica/ORCA-Remote/blob/master/src/wikidoc/images/orca.png]]
 Welcome to the ORCA wiki. ORCA (Open Remote Control Application) is designed to be the new future of software remotes application.
 
 ORCA can be used by different user groups:

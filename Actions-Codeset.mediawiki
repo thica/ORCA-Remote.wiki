@@ -1,4 +1,4 @@
-[[https://github.com/thica/ORCA-Remote/blob/master/src/wikidoc/images/orca.png]]
+[[https://github.com/thica/ORCA-Remote/blob/master/src/wikidoc/images/orca.png]]
 = codeset =
 A helper action for interfaces. If an interface supports codesets, then all codeset actions will be executed by this action. The name is mandantory
 Not for public use!
@@ -11,8 +11,8 @@ Not for public use!
 |codeset
 |}</div>
 A short example:
-<div style="overflow-x: auto;"
+<div style="overflow-x: auto;">
 ```xml
 <action string="codeset" name='left' waitforresponse='0' cmd='Shell' params="input keyevent 21" />
-```
+```
 </div>

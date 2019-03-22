@@ -1,4 +1,4 @@
-[[https://github.com/thica/ORCA-Remote/blob/master/src/wikidoc/images/orca.png]]
+[[https://github.com/thica/ORCA-Remote/blob/master/src/wikidoc/images/orca.png]]
 = Slider =
 The slider widget provides the function of a slider. If you move the slider by mouse or by touch, an action is triggered. You can add a text to the slider knob as well
 If you want to set the position of the slider (The Button Picture), you have to set [PREFIX]_value and the call the updatewidget action.
@@ -43,8 +43,8 @@ The following attributes are additional attributes to common widget and text att
 |}</div>
 
 Below you see an example for a slider
-<div style="overflow-x: auto;"
+<div style="overflow-x: auto;">
 ```xml
 <element name="Amp Volume Center" type="SLIDER" posx="center" posy="middle" width="%70" height="%75" picturenormal="background boxes" picturebutton="button round normal" action="Set Center Volume By Widget"  mindatavalue="-12" maxdatavalue="12" destvar="volume_center" roundpos="0" orientation="vertical" discardmoves="1" fontsize='%w50' caption='icon:volume_up'/>
-```
+```
 </div>

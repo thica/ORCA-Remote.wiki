@@ -1,4 +1,4 @@
-[[https://github.com/thica/ORCA-Remote/blob/master/src/wikidoc/images/orca.png]]
+[[https://github.com/thica/ORCA-Remote/blob/master/src/wikidoc/images/orca.png]]
 
 Please refer to the details of the following pre defined definitions. This is aimed to give you the requiered information how to use/adapt those defintions in your own definition ,mainly by importing them.
 

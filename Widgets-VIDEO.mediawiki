@@ -1,4 +1,4 @@
-[[https://github.com/thica/ORCA-Remote/blob/master/src/wikidoc/images/orca.png]]
+[[https://github.com/thica/ORCA-Remote/blob/master/src/wikidoc/images/orca.png]]
 = VIDEO =
 
 The Video widgets shows a viddeo or a video stream. Supported codecs various by platform. To control the Video Widget (stream address, start, stop, pause,....) you need to enter the name of the widget to a configuration of the ORCA-Video interface. Then you have to send the control commands to the interface. sing the update widget action, you can change the stream address.
@@ -13,8 +13,8 @@ The Video widgets shows a viddeo or a video stream. Supported codecs various by 
 |}</div>
 
 Below you see an example for a video widget
-<div style="overflow-x: auto;"
+<div style="overflow-x: auto;">
 ```xml
 <element name="VIDEO 1" type="VIDEO" height="of:width:self:*0.75" />
-```
+```
 </div>

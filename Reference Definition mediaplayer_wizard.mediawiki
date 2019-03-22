@@ -1,4 +1,4 @@
-[[https://github.com/thica/ORCA-Remote/blob/master/src/wikidoc/images/orca.png]]
+[[https://github.com/thica/ORCA-Remote/blob/master/src/wikidoc/images/orca.png]]
 
 The mediaplayer wizard definition is a helper definition to push mediaplayer wizard templates into the mediaplayer_template definition.
 

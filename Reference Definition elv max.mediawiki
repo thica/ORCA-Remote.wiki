@@ -1,4 +1,4 @@
-[[https://github.com/thica/ORCA-Remote/blob/master/src/wikidoc/images/orca.png]]
+[[https://github.com/thica/ORCA-Remote/blob/master/src/wikidoc/images/orca.png]]
 
 
 The ELV MAX definition control radiator thermostats from ELV and IQ3. It uses the cube it transfer commands to the thermostats. It is designed to use the elv_max interface with the default codeset for it.
@@ -53,7 +53,7 @@ $dvar(definition_alias_mediaplayer_template)_NAVIGATIONBAR : xml block name of t
 
 You can import the definition by using the following syntax in your definition.xml
 
-<div style="overflow-x: auto;"
+<div style="overflow-x: auto;">
 ```xml
 
 <def_parameter>
@@ -70,7 +70,7 @@ alias           ="$dvar(definition_alias_elv_max)"
 definitionvars  ='{"definition_alias_elv_max":"$dvar(definition_alias_elv_max)"}'>elv max</definition>
 </definitionimports>
 
-```
+```
 </div>
 
 = Elements =

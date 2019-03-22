@@ -1,4 +1,4 @@
-[[https://github.com/thica/ORCA-Remote/blob/master/src/wikidoc/images/orca.png]]
+[[https://github.com/thica/ORCA-Remote/blob/master/src/wikidoc/images/orca.png]]
 = iTach =
 The Global Cach&#233; iTach product family allows you to send infrared commands to your devices, based on commands they receive via the network.
 The iTach interface sends commands via TCP to an iTach gateway, which then passes the infrared commands to your devices.
@@ -62,7 +62,7 @@ CODESET_itach_DEVICENAME.xml
 
 A simple codeset file in the iTach format could look like that:
 
-<div style="overflow-x: auto;"
+<div style="overflow-x: auto;">
 ```xml
 <?xml version="1.0" encoding="UTF-8"?>
 <codeset>
@@ -70,7 +70,7 @@ A simple codeset file in the iTach format could look like that:
 <code action="power_off" type="string" cmd="sendir,$cvar(MODULE):$cvar(CONNECTOR),1,38580,1,1,10,30,10,71,9,31,10,30,10,31,10,30,10,71,9,31,10,30,10,31,9,71,10,70,10,71,10,30,10,31,9,1696,10,31,10,70,10,31,9,31,10,30,10,71,10,30,10,71,9,71,10,70,10,31,10,30,10,30,10,71,10,70,10,3858" />
 <code action="up" type="string" cmd="sendir,$cvar(MODULE):$cvar(CONNECTOR),1,38580,1,1,10,30,10,31,10,70,10,70,10,31,10,70,10,70,10,31,10,30,10,31,10,70,10,30,10,71,10,30,10,31,10,1695,10,31,10,30,10,71,10,70,10,30,10,31,10,30,10,70,10,71,10,70,10,31,10,70,10,30,10,71,10,70,10,1696,10,30,10,31,10,70,10,71,10,30,10,70,10,71,10,30,10,30,10,31,10,70,10,31,10,70,10,30,10,31,10,1696,10,30,10,30,10,71,10,70,10,31,10,30,10,30,10,71,10,70,10,70,10,31,10,70,10,31,10,70,10,70,10,3858" />
 </codeset>
-```
+```
 </div>
 
 
