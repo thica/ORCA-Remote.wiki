@@ -43,8 +43,6 @@ The following attributes are additional attributes to common widget and text att
 |}</div>
 
 Below you see an example for a slider
-<div style="overflow-x: auto;">
-```xml
+<div style="overflow-x: auto;">```xml
 <element name="Amp Volume Center" type="SLIDER" posx="center" posy="middle" width="%70" height="%75" picturenormal="background boxes" picturebutton="button round normal" action="Set Center Volume By Widget"  mindatavalue="-12" maxdatavalue="12" destvar="volume_center" roundpos="0" orientation="vertical" discardmoves="1" fontsize='%w50' caption='icon:volume_up'/>
-```
-</div>
+```</div>

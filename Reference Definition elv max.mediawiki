@@ -53,8 +53,7 @@ $dvar(definition_alias_mediaplayer_template)_NAVIGATIONBAR : xml block name of t
 
 You can import the definition by using the following syntax in your definition.xml
 
-<div style="overflow-x: auto;">
-```xml
+<div style="overflow-x: auto;">```xml
 
 <def_parameter>
 <definitionvars>{"definition_alias_elv_max":"ELV_MAX"}</definitionvars>
@@ -70,8 +69,7 @@ alias           ="$dvar(definition_alias_elv_max)"
 definitionvars  ='{"definition_alias_elv_max":"$dvar(definition_alias_elv_max)"}'>elv max</definition>
 </definitionimports>
 
-```
-</div>
+```</div>
 
 = Elements =
 The following elements are defined to use:

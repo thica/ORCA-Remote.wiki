@@ -17,8 +17,6 @@ The following attributes are additional attributes to button widget attributes
 |}</div>
 
 Below you see an example for a switch widget
-<div style="overflow-x: auto;">
-```xml
+<div style="overflow-x: auto;">```xml
 <element name="ButtonBiState" type="SWITCH"  posy="%40" height="of:width:self:*0.25" fontsize='%h50' caption='Switch Button' htextalign='center' vtextalign='middle' picturenormal="button wide*" destvar="STATUSBUTTONBISTATE" action="ToggleButtonBiState"/>
-```
-</div>
+```</div>

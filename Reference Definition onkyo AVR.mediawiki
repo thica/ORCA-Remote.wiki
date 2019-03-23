@@ -40,8 +40,7 @@ The settings from the mediaplayer_template. The appfavorites, cmdfavorites, tvfa
 
 You can import the definition by using the following syntax in your definition.xml
 
-<div style="overflow-x: auto;">
-```xml
+<div style="overflow-x: auto;">```xml
 
 <def_parameter>
 <definitionvars>{ "definition_alias_onkyoavr":                                  "Onkyo AVR Receiver",
@@ -65,8 +64,7 @@ definitionvars  ='{"definition_alias_onkyoavr":                           "$dvar
 "definition_alias_tvfavorites_template":               "$dvar(definition_alias_tvfavorites_unused)"}'>onkyo AVR</definition>
 </definitionimports>
 
-```
-</div>
+```</div>
 
 = Elements =
 The following elements are defined to use:

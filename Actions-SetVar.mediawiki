@@ -24,9 +24,7 @@ You can use the short form as well:
 "setvar varname=varvalue"
 
 A short example:
-<div style="overflow-x: auto;">
-```xml
+<div style="overflow-x: auto;">```xml
 <action name="" string="setvar" varname="POWERSTATUS_kodi" varvalue="OFF" />
 <action name="" string="setvar POWERSTATUS_kodi=OFF" />
-```
-</div>
+```</div>

@@ -58,8 +58,7 @@ You need to define the codeset filename, which contains the command set for your
 
 A codeset file could look like that (shortened version):
 
-<div style="overflow-x: auto;">
-```xml
+<div style="overflow-x: auto;">```xml
 <?xml version='1.0' encoding='UTF-8'?>
 <!-- Translates Orca Actions to Interface Commands action = Orca Action String -->
 <codeset>
@@ -68,8 +67,7 @@ A codeset file could look like that (shortened version):
 <!-- KEYCODE_DPAD_XXXX -->
 <action string="codeset" name='left' waitforresponse='0' cmd='Shell' params="input keyevent 21" />
 </codeset>
-```
-</div>
+```</div>
 
 {| class="wikitable"
 ! align="left" | Attribute

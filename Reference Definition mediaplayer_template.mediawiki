@@ -116,8 +116,7 @@ $dvar(definition_alias_mediaplayer_template)_GESTUREACTION[x]" : Gesture action
 
 You can import the definition by using the following syntax in your definition.xml
 
-<div style="overflow-x: auto;">
-```xml
+<div style="overflow-x: auto;">```xml
 
 <def_parameter>
 <definitionvars>{"definition_alias_mediaplayer_template":"Mediaplayer",
@@ -139,8 +138,7 @@ definitionvars  ='{"definition_alias_mediaplayer_template":     "$dvar(definitio
 "definition_alias_tvfavorites_template":     "$dvar(definition_alias_tvfavorites_template)"}'>mediaplayer_template</definition>
 </definitionimports>
 
-```
-</div>
+```</div>
 
 = Elements =
 The following elements are defined to use:

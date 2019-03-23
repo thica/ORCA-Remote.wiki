@@ -117,8 +117,7 @@ The following attributes are used to define attributes
 = Example =
 
 Below you see an example for a skin definition
-<div style="overflow-x: auto;">
-```xml
+<div style="overflow-x: auto;">```xml
 
 <?xml version="1.0" encoding="utf-8"?>
 
@@ -188,5 +187,4 @@ Below you see an example for a skin definition
 <attribute name="defaultfont" att="Font1"/>
 </attributes>
 </skin>
-```
-</div>
+```</div>

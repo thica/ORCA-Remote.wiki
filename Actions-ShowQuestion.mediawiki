@@ -30,8 +30,6 @@ This actions open a separate page where the user can answer a question. Can be u
 |}</div>
 
 A short example:
-<div style="overflow-x: auto;">
-```xml
+<div style="overflow-x: auto;">```xml
 <action name="My Qustion" string="showquestion" title="Mytitle" message="MyMessage" actionyes="myYesAction" actionno="myNoAction"/>
-```
-</div>
+```</div>

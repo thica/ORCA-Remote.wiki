@@ -35,8 +35,6 @@ If the call is triggred directly by a widget click, each action parameter from t
 
 
 A short example:
-<div style="overflow-x: auto;">
-```xml
+<div style="overflow-x: auto;">```xml
 <action name="Return to last page" string="call gotolastpage" />
-```
-</div>
+```</div>

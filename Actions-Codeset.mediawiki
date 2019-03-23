@@ -11,8 +11,6 @@ Not for public use!
 |codeset
 |}</div>
 A short example:
-<div style="overflow-x: auto;">
-```xml
+<div style="overflow-x: auto;">```xml
 <action string="codeset" name='left' waitforresponse='0' cmd='Shell' params="input keyevent 21" />
-```
-</div>
+```</div>

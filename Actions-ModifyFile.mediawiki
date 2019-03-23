@@ -54,8 +54,6 @@ This action will modify the error code (0=success, 1=failure)
 exist returns "TRUE" or "FALSE"
 
 A short example:
-<div style="overflow-x: auto;">
-```xml
+<div style="overflow-x: auto;">```xml
 <action name="" string="modifyfile" filename="definition.ini" operator="copy" dstfilename="definition.old"/>
-```
-</div>
+```</div>

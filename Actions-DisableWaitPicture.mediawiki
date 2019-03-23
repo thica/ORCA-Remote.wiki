@@ -11,8 +11,6 @@ Hides the wait picture.
 |disablewaitpicture
 |}</div>
 A short example:
-<div style="overflow-x: auto;">
-```xml
+<div style="overflow-x: auto;">```xml
 <action name="" string="disablewaitpicture" />
-```
-</div>
+```</div>

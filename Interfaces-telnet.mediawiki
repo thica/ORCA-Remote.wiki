@@ -70,8 +70,7 @@ You need to define the codeset filename, which contains the command set for your
 
 A  codeset file could look like that (shortened version):
 
-<div style="overflow-x: auto;">
-```xml
+<div style="overflow-x: auto;">```xml
 <?xml version="1.0" encoding="UTF-8"?>
 <codeset>
 <code action='getdeviceinfo'    type="string" waitforresponse='1' requesttype='GET'  cmd=''                   headers='{"Connection":"Keep-Alive","Accept-Encoding":"gzip"}' parseoption='xml' ldestvar='"MANUFACTURER","MODELNAME"' getvar='ORCAMULTI"{urn:schemas-upnp-org:device-1-0}device,{urn:schemas-upnp-org:device-1-0}manufacturer","{urn:schemas-upnp-org:device-1-0}device,{urn:schemas-upnp-org:device-1-0}modelName"' />
@@ -84,8 +83,7 @@ A  codeset file could look like that (shortened version):
 <code action="key_2"            type="soap" waitforresponse='0' requesttype='POST' cmd='/loewe_tablet_0001' headers='{$var(loeweheader),"SOAPAction": "InjectRCKey"}' params='$var(loeweparams)&lt;n0:InjectRCKey&gt; &lt;fcid&gt;$cvar(FCID)&lt;/fcid&gt; &lt;ClientId&gt;$cvar(CLIENTID)&lt;/ClientId&gt; &lt;n0:InputEventSequence i:type="n0:InputEventSequence"&gt; &lt;n0:RCKeyEvent i:type="n0:RCKeyEvent" alphabet="l2700" mode="press" value="2" />&gt; &lt;n0:RCKeyEvent i:type="n0:RCKeyEvent" alphabet="l2700" mode="release" value="2" />&gt; &lt;/n0:InputEventSequence>&lt;/n0:InjectRCKey>&lt;/v:Body>&lt;/v:Envelope>' />
 <code action="key_3"            type="soap" waitforresponse='0' requesttype='POST' cmd='/loewe_tablet_0001' headers='{$var(loeweheader),"SOAPAction": "InjectRCKey"}' params='$var(loeweparams)&lt;n0:InjectRCKey&gt; &lt;fcid&gt;$cvar(FCID)&lt;/fcid&gt; &lt;ClientId&gt;$cvar(CLIENTID)&lt;/ClientId&gt; &lt;n0:InputEventSequence i:type="n0:InputEventSequence"&gt; &lt;n0:RCKeyEvent i:type="n0:RCKeyEvent" alphabet="l2700" mode="press" value="3" />&gt; &lt;n0:RCKeyEvent i:type="n0:RCKeyEvent" alphabet="l2700" mode="release" value="3" />&gt; &lt;/n0:InputEventSequence>&lt;/n0:InjectRCKey>&lt;/v:Body>&lt;/v:Envelope>' />
 </codeset>
-```
-</div>
+```</div>
 
 
 {| class="wikitable"
@@ -129,17 +127,13 @@ Variable replacement: You can use variable placeholder to use variables in your 
 
 Example:
 The following line requests the current playerid from KODI/XBMC , and places the result as a local variable "playerid"
-<div style="overflow-x: auto;">
-```xml
-<code action='getplayerid' cmd='{"jsonrpc":"2.0","method":"Player.GetActivePlayers"}' ldestvar='playerid' getvar='result,playerid'/>```
-</div>
+<div style="overflow-x: auto;">```xml
+<code action='getplayerid' cmd='{"jsonrpc":"2.0","method":"Player.GetActivePlayers"}' ldestvar='playerid' getvar='result,playerid'/>```</div>
 
 
 The following line request to get the playerid first, and then uses the result in the command to control the play of KODI/XBMC
-<div style="overflow-x: auto;">
-```xml
-<code action='stop' cmd='{"jsonrpc":"2.0","method":"Player.Stop", "params":{"playerid":$cvar(playerid)} }' preaction='getplayerid'/>```
-</div>
+<div style="overflow-x: auto;">```xml
+<code action='stop' cmd='{"jsonrpc":"2.0","method":"Player.Stop", "params":{"playerid":$cvar(playerid)} }' preaction='getplayerid'/>```</div>
 
 
 You can have as much actions as you like in your codeset file. You can use the same assignment file for several configurations.WikiDoc:End

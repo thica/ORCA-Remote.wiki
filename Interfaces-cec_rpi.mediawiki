@@ -39,8 +39,7 @@ You need to define the codeset filename, which contains the command set for your
 
 A  codeset file could look like that (shortened version):
 
-<div style="overflow-x: auto;">
-```xml
+<div style="overflow-x: auto;">```xml
 <codeset>
 <action string="codeset" name="power_off"    waitforresponse='0' cmd='echo "tx $cvar(TARGET) 36" | cec-client -s\r\n' />
 <action string="codeset" name="power_on"     waitforresponse='0' cmd='echo "on $cvar(DESTTYPE)" |  cec-client -s\r\n' />
@@ -57,8 +56,7 @@ A  codeset file could look like that (shortened version):
 <action string="codeset" name='up'           waitforresponse='0' cmd='echo "tx $cvar(TARGET) 44 01" | cec-client -s\r\n' />
 <action string="codeset" name='down'         waitforresponse='0' cmd='echo "tx $cvar(TARGET) 44 02" | cec-client -s\r\n' />
 </codeset>
-```
-</div>
+```</div>
 
 {| class="wikitable"
 ! align="left" | Attribute

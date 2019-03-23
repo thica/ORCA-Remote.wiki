@@ -18,8 +18,6 @@ There are only a few additional attributes to the common widget attributs
 |}</div>
 
 Below you see an example for a picture widget
-<div style="overflow-x: auto;">
-```xml
+<div style="overflow-x: auto;">```xml
 <element name='Picture BULB Lumi ON' type='PICTURE' posx='center' posy='top' height='of:width:self:*1.4' picturenormal='bulb on' enabled='0'/>
-```
-</div>
+```</div>

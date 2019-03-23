@@ -21,8 +21,6 @@ The Settings widget shows various settings dialogs. This is a more like internal
 |}</div>
 
 Below you see an example for a settings widget
-<div style="overflow-x: auto;">
-```xml
+<div style="overflow-x: auto;">```xml
 <element name='definitionsettings' type='SETTINGS' settingstype='definition' />
-```
-</div>
+```</div>

@@ -5,8 +5,7 @@ There are several files, where actions are defined:
 
 The actions.xml is the main file, which defines, which action files should be loaded. It is a standard system file, so you should not change it.
 
-<div style="overflow-x: auto;">
-```xml
+<div style="overflow-x: auto;">```xml
 <?xml version="1.0" encoding="UTF-8"?>
 <!-- It is NOT wise to change this document, change the custom include files instead!! -->
 <ORCA>
@@ -24,8 +23,7 @@ the actions will be executed before the first page is displayed -->
 <xi:include href="$var(DEFINITIONPATH)/actions/customactions.xml" parse="xml" />
 </actions>
 </ORCA>
-```
-</div>
+```</div>
 
 You see, that four files are loaded to define your action structure:
 
@@ -46,8 +44,7 @@ Page start actions are actions, that will be loaded at systemstart, after the de
 
 A typical custompagestartactions.xml file might look like this:
 
-<div style="overflow-x: auto;">
-```xml
+<div style="overflow-x: auto;">```xml
 <?xml version="1.0" encoding="UTF-8"?>
 <includes>
 <pagestartaction name="appstart">
@@ -74,18 +71,15 @@ A typical custompagestartactions.xml file might look like this:
 <action name="" string="call PageStart Page_Device_$dvar(definition_alias_firetv)" />
 </pagestartaction>
 </includes>
-```
-</div>
+```</div>
 
 
 Some explanation to this:
 
-<div style="overflow-x: auto;">
-```xml
+<div style="overflow-x: auto;">```xml
 <pagestartaction name='appstart'>
 <pagestartaction name='definitionstart'>
-```
-</div>
+```</div>
 
 This defines, where to execute the pagestartactions.
 
@@ -99,21 +93,17 @@ You can add pagestopactions as well, which then will be executed, before a page 
 
 Some more words to the example above, to the appstart actions:
 
-<div style="overflow-x: auto;">
-```xml
+<div style="overflow-x: auto;">```xml
 <action name="" string="setvar" varname="POWERSTATUS_$dvar(definition_alias_mediaplayer_template)" varvalue="OFF" />
 <action name="" string="modifyvar" varname="inputstring"  operator="load" parameter1="" parameter2="$dvar(definition_alias_mediaplayer_template)"/>
-```
-</div>
+```</div>
 
 These initally sets the power status of your devices, or the status of your actions. This is helpful, if you have devices, which have the same command to toggle the power status. You might also prevent to execute some actions twice, when you re-enter your activities page.
 
-<div style="overflow-x: auto;">
-```xml
+<div style="overflow-x: auto;">```xml
 <action name="" string="getsaveorcasetting" configtype="$var(DEFINITIONNAME)" varname="$dvar(definition_alias_firetv)_INTERFACE_MAIN"        varvalue="android_adb" />
 <action name="" string="getsaveorcasetting" configtype="$var(DEFINITIONNAME)" varname="$dvar(definition_alias_firetv)_CONFIGNAME_MAIN"       varvalue="DEVICE_$dvar(definition_devicename_firetv)" />
-```
-</div>
+```</div>
 
 
 This lines initializes the interfaces to use to a default value. The user can change this using the settings pages
@@ -122,11 +112,9 @@ This lines initializes the interfaces to use to a default value. The user can ch
 
 The definition start actions will be executed, after the definiton has been loaded. You need to set the DEFINITIONSTARTPAGE variable, which define the first page to shaw
 
-<div style="overflow-x: auto;">
-```xml
+<div style="overflow-x: auto;">```xml
 <action name="" string="setvar" varname="DEFINITIONSTARTPAGE" varvalue="Page_Main" />
-```
-</div>
+```</div>
 
 Here you see, that the first page to start is a page named "Page_Main"
 
@@ -134,8 +122,7 @@ Here you see, that the first page to start is a page named "Page_Main"
 
 Actions are either standard actions or custom actions. Standard actions are a set of generic actions, which are stored in the standardactions.xml file, which you can find in the [orca_root]\actions path. You should never change this file. A (short) example could look like this:
 
-<div style="overflow-x: auto;">
-```xml
+<div style="overflow-x: auto;">```xml
 <?xml version="1.0" encoding="UTF-8"?>
 <includes>
 <action name="StopApp" string="stopapp" />
@@ -148,13 +135,11 @@ Actions are either standard actions or custom actions. Standard actions are a se
 <action name="Send Power Off" string="sendcommand" commandname="power_off" />
 <action name="Send OK" string="sendcommand" commandname="ok" />
 </includes>
-```
-</div>
+```</div>
 
 Custom actions are stored in the the customactions.xml file, which you can find in the [orca_root]\definitions\[definition name]\actions path. Here you define all your your actions, which are specific to your definition or are missing in the standardactions file. Such a file could look like this:
 
-<div style="overflow-x: auto;">
-```xml
+<div style="overflow-x: auto;">```xml
 ?xml version="1.0" encoding="UTF-8"?>
 <includes  xmlns:xi="http://www.w3.org/2001/XInclude">
 <action name="Send Start Kodi $dvar(definition_alias_enigma2)">
@@ -171,6 +156,5 @@ Custom actions are stored in the the customactions.xml file, which you can find 
 </action>
 </includes>
 
-```
-</div>
+```</div>
 

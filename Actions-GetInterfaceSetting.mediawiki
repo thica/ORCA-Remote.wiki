@@ -22,8 +22,6 @@ Reads a parameter from the interface.ini file. Important: You can't use this com
 |Destination var
 |}</div>
 A short example:
-<div style="overflow-x: auto;">
-```xml
+<div style="overflow-x: auto;">```xml
 <action name="" string="getinterfacesetting" interfacename="eiscp" configname="myconfig" varname="uHost" retvar="DISCOVERHOST"/>
-```
-</div>
+```</div>

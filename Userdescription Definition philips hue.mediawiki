@@ -1,0 +1,47 @@
+[[https://github.com/thica/ORCA-Remote/blob/master/src/wikidoc/images/orca.png]]
+= Philips Hue =
+The Phillips Hue definition controls Philips Hue devices by controlling the hue bridge. You need to pair Orca with the bridge.
+You can use two different screens to control the lamps. One screen you detailled control options including color control.
+The second screen gives you the option to control and dim all lamps at the same time.
+
+
+todo: add screenshot
+[[File: |link=]]
+
+This definition has the following capabilities
+
+<div style="overflow:auto; ">
+{| class="wikitable"
+! align="left" | Capability
+! align="left" | Description
+|-
+|Orientation
+|Landscape and portrait
+|-
+|Screen Size
+|
+* large / landscape
+* large / portrait
+|-
+|Interfaces
+|url
+|}</div>
+
+= Settings =
+
+This definition has the following settings:
+
+<div style="overflow:auto; ">
+{| class="wikitable"
+! align="left" | Setting
+! align="left" | Description
+|-
+|Startpage
+|The startpage for the definition, could be either Universal or Detailed
+|-
+|Control Type (x)
+|The control type for the device: Dimmable or just on/off device
+|-
+|Name (x)
+|The name of the device
+|}</div>

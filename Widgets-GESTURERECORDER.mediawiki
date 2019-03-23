@@ -15,8 +15,6 @@ There are no further attributes to the common widget attributes
 |}</div>
 
 Below you see an example for a gesturerecorder widget
-<div style="overflow-x: auto;">
-```xml
+<div style="overflow-x: auto;">```xml
 <element name='GestureRecorder' type='GESTURERECORDER' posx="center" posy="middle" width="%90" height="%90" backgroundcolor='#454545ff' />
-```
-</div>
+```</div>

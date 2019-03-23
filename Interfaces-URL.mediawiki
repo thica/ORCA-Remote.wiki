@@ -60,8 +60,7 @@ You need to define the codeset filename, which contains the command set for your
 
 A  codeset file could look like that (shortened version):
 
-<div style="overflow-x: auto;">
-```xml
+<div style="overflow-x: auto;">```xml
 <action string="codeset" name='info'             type="soap" rc_key="79"  waitforresponse='0' requesttype='POST' cmd='$var(loewe_URL)' headers='$var(loeweheader_injectkey)' params='$var(loeweparams_injectkey_l2700)'/>
 <action string="codeset" name='key_1'            type="soap" rc_key="1"   waitforresponse='0' requesttype='POST' cmd='$var(loewe_URL)' headers='$var(loeweheader_injectkey)' params='$var(loeweparams_injectkey_l2700)'/>
 <action string="codeset" name='key_2'            type="soap" rc_key="2"   waitforresponse='0' requesttype='POST' cmd='$var(loewe_URL)' headers='$var(loeweheader_injectkey)' params='$var(loeweparams_injectkey_l2700)'/>
@@ -77,8 +76,7 @@ A  codeset file could look like that (shortened version):
 <action string="codeset" name='pip_toggle'       type="soap" rc_key="10" waitforresponse='0' requesttype='POST' cmd='$var(loewe_URL)' headers='$var(loeweheader_injectkey)' params='$var(loeweparams_injectkey_l2700)'/>
 <action string="codeset" name='mute_toggle'      type="soap" rc_key="13" waitforresponse='0' requesttype='POST' cmd='$var(loewe_URL)' headers='$var(loeweheader_injectkey)' params='$var(loeweparams_injectkey_l2700)'/>
 
-```
-</div>
+```</div>
 
 
 {| class="wikitable"

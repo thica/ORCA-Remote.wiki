@@ -12,8 +12,6 @@ Quits Orca Remote Application (without Question)
 |}</div>
 
 A short example:
-<div style="overflow-x: auto;">
-```xml
+<div style="overflow-x: auto;">```xml
 <action name="Stop ORCA" string="stopapp" />
-```
-</div>
+```</div>

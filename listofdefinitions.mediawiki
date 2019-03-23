@@ -6,6 +6,7 @@
 * [[Userdescription Definition mediaplayer_template|mediaplayer_template]]
 * [[Userdescription Definition mediaplayer_wizard|mediaplayer_wizard]]
 * [[Userdescription Definition onkyo AVR|onkyo AVR]]
+* [[Userdescription Definition philips hue|philips hue]]
 * [[Userdescription Definition showcase|showcase]]
 * [[Userdescription Definition tvfavorites_template|tvfavorites_template]]
 

@@ -30,8 +30,6 @@ Please play around with the page effects to get a visual expression of the effec
 |}</div>
 
 A short example:
-<div style="overflow-x: auto;">
-```xml
+<div style="overflow-x: auto;">```xml
 <action name="Set effect page" string="setpageeffect" effect="side" direction="left"/>
-```
-</div>
+```</div>

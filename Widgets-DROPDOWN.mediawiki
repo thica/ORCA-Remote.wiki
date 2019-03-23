@@ -31,8 +31,6 @@ The following attributes are additional attributes to button widget attributes:
 |}</div>
 
 Below you see an example for a dropdown widget
-<div style="overflow-x: auto;">
-```xml
+<div style="overflow-x: auto;">```xml
 <element name="Dropdown" type="DROPDOWN" fontsize='%h50' caption='My Dropdown' captions='Option 1,Option 2,Option 3,Option 4' actions=',,,' htextalign='center' vtextalign='middle' picturenormal="button wide*" framecolor='$var(dimmed)' framewidth='500'/>
-```
-</div>
+```</div>

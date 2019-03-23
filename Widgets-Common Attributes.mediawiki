@@ -81,9 +81,7 @@ Puts the widget on top of the Anchor with name "Anchor Name"
 
 An example line for a widget could look like the example below.
 
-<div style="overflow-x: auto;">
-```xml
+<div style="overflow-x: auto;">```xml
 <element name='Button Power On' type='BUTTON' posx='left' posy='top' height='%50' picturenormal='button square*' action='Send Power On'  fontsize='%h70'  textcolor='$var(green)' caption='icon:power_on' />
 <element name="Button Back" type="BUTTON" posx="right" posy="top" width="%12" height="of:width:self" picturenormal="button wide*" action="Show Page" actionpars='{"pagename":"$var(LASTPAGE)"}' fontsize='%h40' caption="icon:close_window" />
-```
-</div>
+```</div>

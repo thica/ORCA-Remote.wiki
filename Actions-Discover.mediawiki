@@ -21,8 +21,6 @@ If gui set to 0, a silent discover is performed and the LASTERRORCoDE is set to 
 
 |}</div>
 A short example:
-<div style="overflow-x: auto;">
-```xml
+<div style="overflow-x: auto;">```xml
 <action string="discover" />
-```
-</div>
+```</div>
