@@ -14,6 +14,8 @@ Sets the picture to activated while an internal step blocks the app (eg. Creatio
 |Name of the picture to show
 |}</div>
 A short example:
-<div style="overflow-x: auto;">```xml
+<div style="overflow-x: auto;">
+```xml
 <action name="" string="setwaitpicture" picturename="Picture Wait" />
-```</div>
+```
+</div>

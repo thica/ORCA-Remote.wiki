@@ -41,7 +41,7 @@ The main page, dropdown for inputs/source control. The available sources will be
 [[https://github.com/thica/ORCA-Remote/blob/master/src/definitions/onkyo AVR/wikidoc/ORCA_MAIN_EFFECTS.png]]
 The main page, dropdown for audio effects. The available audio effects will be pulled from the receiver. Note: The names for the audio effects may differ from the display, as the receiver just returns a number, and the correct name to the number might be different on different models.
 
-If the dropdowns are empty, the defintion struggled to get valid receiver information from the device. Try to press at the receiver symbol to pull them again. Some ONKYO receiver have a weak network stack so the network communication gets broken for a while. Nothing I can fix.
+If the dropdowns are empty, the definition struggled to get valid receiver information from the device. Try to press at the receiver symbol to pull them again. Some ONKYO receiver have a weak network stack so the network communication gets broken for a while. Nothing I can fix.
 
 
 = Settings =

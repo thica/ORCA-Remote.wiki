@@ -11,7 +11,8 @@ The eiscp interface supports triggers. The main command (3 char string) is used 
 Some common trigger and varlink examples:
 Note: the varlink names will be computed by the varnames given by "IFA" and "IFV" for the audio and video information.
 
-<div style="overflow-x: auto;">```xml
+<div style="overflow-x: auto;">
+```xml
 <action name="Add Trigger Subwoofer Volume"  string="addtrigger"  triggername ="SWL" actionname="trigger_on_subwoofervolume"  retvar="subwoofervolume"    interface="eiscp" configname="ONKYO"/>
 <action name="Add Trigger Center Volume"     string="addtrigger"  triggername ="CTL" actionname="trigger_on_centervolume"     retvar="centervolume"       interface="eiscp" configname="ONKYO"/>
 <action name="Add Trigger Main Volume"       string="addtrigger"  triggername ="MVL" actionname="trigger_on_volume_main"      retvar="mainvolume"         interface="eiscp" configname="ONKYO"/>
@@ -40,7 +41,8 @@ Note: the varlink names will be computed by the varnames given by "IFA" and "IFV
 <action name=""                              string="addvarlink"  varname="videoinfo_video_output_color"       linktype="widget" widgetname="VideoInfo Textvalue Output Color" />
 <action name=""                              string="addvarlink"  varname="videoinfo_video_output_bits"        linktype="widget" widgetname="VideoInfo Textvalue Output Bits" />
 <action name=""                              string="addvarlink"  varname="videoinfo_video_output_effect"      linktype="widget" widgetname="VideoInfo Textvalue Output Effect" />
-```</div>
+```
+</div>
 
 The settings are self explained, please use "discover" as a host name (default setting), if you want the interface to discover your ONKYO device.
 

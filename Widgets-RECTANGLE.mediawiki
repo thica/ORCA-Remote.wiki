@@ -17,6 +17,8 @@ The following attributes are additional attributes to common widget attributes
 |}</div>
 
 Below you see an example for a rectangle
-<div style="overflow-x: auto;">```xml
+<div style="overflow-x: auto;">
+```xml
 <element name="Rectangle 1" type="RECTANGLE" posx="%70" posy="%10" width="%8" height="of:width:self:*1.2"  backgroundcolor='#00FF0040' />
-```</div>
+```
+</div>

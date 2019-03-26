@@ -28,6 +28,8 @@ Valid options are
 * ENFORCESTOPACTIONS
 |}</div>
 A short example:
-<div style="overflow-x: auto;">```xml
+<div style="overflow-x: auto;">
+```xml
 <action name="gotolastpage" string="showpage" pagename="$var(LASTPAGE)" />
-```</div>
+```
+</div>

@@ -1,11 +1,11 @@
 [[https://github.com/thica/ORCA-Remote/blob/master/src/wikidoc/images/orca.png]]
-
+s
 
 The ELV MAX definition control radiator thermostats from ELV and IQ3. It uses the cube it transfer commands to the thermostats. It is designed to use the elv_max interface with the default codeset for it.
 All actions are within the customcommands action file, the layout is for large portrait and and landscape devices. Smaller devices will work, but controls will be small.
 
 [[https://github.com/thica/ORCA-Remote/blob/master/src/definitions/mediaplayer_template/wikidoc/mediaplayer_template_main_large_landscape.png]]
-The main page in large screen and landscape mode. For more details please have a look in the user decription for the defintion
+The main page in large screen and landscape mode. For more details please have a look in the user decription for the definition
 
 This definition has the following capabilities
 
@@ -30,10 +30,6 @@ This definition has the following capabilities
 = Definitionvars =
 This definition uses the following definitionvars:
 
-<setting title="$lvar(elvmax_10202)" desc="$lvar(elvmax_10203)"    var="$dvar(definition_alias_elv_max)_max_temperature" type="numericslider" default="25" min="0" max="60" roundpos="0"/>
-<setting title="$lvar(elvmax_10204)" desc="$lvar(elvmax_10204)"    var="$dvar(definition_alias_elv_max)_min_temperature" type="numericslider" default="10" min="0" max="60" roundpos="0"/>
-<setting title="$lvar(elvmax_10240)" desc="$lvar(elvmax_10241)"    var="$dvar(definition_alias_elv_max)_NAVIGATIONBAR"   type="string"   default="$var(STANDARDELEMENTSPATH)/block_topline.xml" />
-
 * "definition_alias_elv_max": default value = "ELV_MAX"
 
 = Settings =
@@ -53,7 +49,8 @@ $dvar(definition_alias_mediaplayer_template)_NAVIGATIONBAR : xml block name of t
 
 You can import the definition by using the following syntax in your definition.xml
 
-<div style="overflow-x: auto;">```xml
+<div style="overflow-x: auto;">
+```xml
 
 <def_parameter>
 <definitionvars>{"definition_alias_elv_max":"ELV_MAX"}</definitionvars>
@@ -69,7 +66,8 @@ alias           ="$dvar(definition_alias_elv_max)"
 definitionvars  ='{"definition_alias_elv_max":"$dvar(definition_alias_elv_max)"}'>elv max</definition>
 </definitionimports>
 
-```</div>
+```
+</div>
 
 = Elements =
 The following elements are defined to use:

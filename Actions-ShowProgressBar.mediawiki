@@ -28,6 +28,8 @@ Shows a progressar popup, updates the progressbar value & bar or closes a progre
 
 If title is empty, message is empty and current is 0, the the progressbar will be closed
 A short example:
-<div style="overflow-x: auto;">```xml
+<div style="overflow-x: auto;">
+```xml
 <action name="Show the popup" string="showprogressbar" title="My Title" message="My Message" max="100" />
-```</div>
+```
+</div>

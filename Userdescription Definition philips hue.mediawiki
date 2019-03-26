@@ -4,9 +4,10 @@ The Phillips Hue definition controls Philips Hue devices by controlling the hue 
 You can use two different screens to control the lamps. One screen you detailled control options including color control.
 The second screen gives you the option to control and dim all lamps at the same time.
 
-
-todo: add screenshot
-[[File: |link=]]
+[[https://github.com/thica/ORCA-Remote/blob/master/src/definitions/philips hue/wikidoc/philips_hue_detailed_large_landscape.png]]
+[[https://github.com/thica/ORCA-Remote/blob/master/src/definitions/philips hue/wikidoc/philips_hue_universal_large_landscape.png]]
+[[https://github.com/thica/ORCA-Remote/blob/master/src/definitions/philips hue/wikidoc/philips_hue_detailed_large_portrait.png]]
+[[https://github.com/thica/ORCA-Remote/blob/master/src/definitions/philips hue/wikidoc/philips_hue_universal_large_portrait.png]]
 
 This definition has the following capabilities
 

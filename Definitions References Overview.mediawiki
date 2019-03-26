@@ -1,14 +1,16 @@
 [[https://github.com/thica/ORCA-Remote/blob/master/src/wikidoc/images/orca.png]]
 
-Please refer to the details of the following pre defined definitions. This is aimed to give you the requiered information how to use/adapt those defintions in your own definition ,mainly by importing them.
+Please refer to the details of the following pre defined definitions. This is aimed to give you the requiered information how to use/adapt those definitions in your own definition ,mainly by importing them.
 
 * [[Reference Definition appfavorites_template|appfavorites_template]]
 * [[Reference Definition cmdfavorites_template|cmdfavorites_template]]
 * [[Reference Definition elv max|elv max]]
+* [[Reference Definition fhem20 example|fhem20 example]]
 * [[Reference Definition mediaplayer_template|mediaplayer_template]]
 * [[Reference Definition mediaplayer_wizard|mediaplayer_wizard]]
 * [[Reference Definition onkyo AVR|onkyo AVR]]
 * [[Reference Definition philips_hue|philips_hue]]
 * [[Reference Definition showcase|showcase]]
 * [[Reference Definition tvfavorites_template|tvfavorites_template]]
+* [[Reference Definition unraid simple|unraid simple]]
 

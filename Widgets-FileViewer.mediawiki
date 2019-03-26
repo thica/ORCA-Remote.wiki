@@ -19,6 +19,8 @@ The following attributes are additional attributes to common widget attributes a
 |}</div>
 
 Below you see an example for a fileviewer widget
-<div style="overflow-x: auto;">```xml
+<div style="overflow-x: auto;">
+```xml
 <element name="Shows a definition files" type="FILEVIEWER"  filename="$var(DEFINITIONPATH)/definition.xml" htextalign="left" vtextalign="top" backgroundcolor='#FFFFFFFF' />
-```</div>
+```
+</div>

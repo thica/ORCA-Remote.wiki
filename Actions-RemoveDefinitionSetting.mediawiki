@@ -24,6 +24,8 @@ If given, this is variable name of the single setting within the definitionsetti
 If you want to remove a complete section you need to pass the title name as the variable name
 |}</div>
 A short example:
-<div style="overflow-x: auto;">```xml
+<div style="overflow-x: auto;">
+```xml
 <action name="Remove the Numberpad settings from the imported setting" string="removedefinitionsetting" definitionname="kodi_mediaplayer_template" settingname="$lvar(mediaplayertemplate_10070) ($dvar(definition_alias_mediaplayer_template))"/>
-```</div>
+```
+</div>

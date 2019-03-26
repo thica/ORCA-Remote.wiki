@@ -26,7 +26,8 @@ The host parameter defines the host name or IP address of the device you want to
 
 A simple codeset file could look like that:
 
-<div style="overflow-x: auto;">```xml
+<div style="overflow-x: auto;">
+```xml
 <?xml version="1.0" encoding="UTF-8"?>
 <codeset>
 <code action="teletext" type="key" cmd="v" />
@@ -77,7 +78,8 @@ A simple codeset file could look like that:
 <code action="previous_chapter" type="key" cmd="]" />
 <code action="test" type="macro" cmd="Start Winamp" />
 </codeset>
-```</div>
+```
+</div>
 
 
 {| class="wikitable"

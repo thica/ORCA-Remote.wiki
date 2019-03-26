@@ -36,7 +36,8 @@ You need to define the codeset filename, which contains the command set for your
 
 A  codeset file could look like that (shortened version):
 
-<div style="overflow-x: auto;">```xml
+<div style="overflow-x: auto;">
+```xml
 <?xml version="1.0" encoding="UTF-8"?>
 <codeset>
 <action name="power_toggle" >
@@ -48,7 +49,8 @@ A  codeset file could look like that (shortened version):
 <action string="codeset" name="up"                       type="string"  cmd="RCKY41  " />
 <action string="codeset" name="down"                     type="string"  cmd="RCKY42  " />
 </codeset>
-```</div>
+```
+</div>
 
 {| class="wikitable"
 ! align="left" | Attribute

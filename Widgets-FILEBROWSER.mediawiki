@@ -24,6 +24,8 @@ The following attributes are additional attributes to common widget attributes
 
 
 Below you see an example for a filebrowser widget
-<div style="overflow-x: auto;">```xml
+<div style="overflow-x: auto;">
+```xml
 <element name="FileBrowser" type="FILEBROWSER"  dirselect="1" action="Fkt Import_Export" actioncancel="gotosettingspage"/>
-```</div>
+```
+</div>

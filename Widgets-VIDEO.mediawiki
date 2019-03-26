@@ -13,6 +13,8 @@ The Video widgets shows a viddeo or a video stream. Supported codecs various by 
 |}</div>
 
 Below you see an example for a video widget
-<div style="overflow-x: auto;">```xml
+<div style="overflow-x: auto;">
+```xml
 <element name="VIDEO 1" type="VIDEO" height="of:width:self:*0.75" />
-```</div>
+```
+</div>

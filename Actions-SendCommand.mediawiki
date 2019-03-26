@@ -23,6 +23,8 @@ The core action. This sends a command to an interface. The command parameter are
 |Configuration to use
 |}</div>
 A short example:
-<div style="overflow-x: auto;">```xml
+<div style="overflow-x: auto;">
+```xml
 <action name="Send Set Volume Sub" string="sendcommand" commandname="setvolumesub" commandparameter='{"volumetoset":"$var(volumetoset)"}'/>
-```</div>
+```
+</div>

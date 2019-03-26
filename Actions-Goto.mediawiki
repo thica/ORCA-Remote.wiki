@@ -16,6 +16,8 @@ You also could use a short form, where the label is added directly to the string
 |Action to jump to
 |}</div>
 A short example:
-<div style="overflow-x: auto;">```xml
+<div style="overflow-x: auto;">
+```xml
 <action name="goto exit" string="goto" label="End Function"/>
-```</div>
+```
+</div>

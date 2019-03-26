@@ -33,6 +33,8 @@ e.g.: *@* updates all widgets on all pages
 |Dont raise an error if widget is missing
 |}</div>
 A short example:
-<div style="overflow-x: auto;">```xml
+<div style="overflow-x: auto;">
+```xml
 <action name="update wait message" string="updatewidget" widgetname="Message Wait@Page_Wait_For_Device" />
-```</div>
+```
+</div>

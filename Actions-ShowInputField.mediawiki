@@ -15,6 +15,8 @@ It is recommended to used the "TEXTINPUT" widget for user input, instead of call
 |destination varname for the input
 |}</div>
 A short example:
-<div style="overflow-x: auto;">```xml
+<div style="overflow-x: auto;">
+```xml
 <action name="Opens a input popup" string="showinputfield" varname="myinput" />
-```</div>
+```
+</div>

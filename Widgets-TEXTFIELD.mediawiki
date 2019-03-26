@@ -48,6 +48,8 @@ The following attributes are additional attributes to common widget attributs
 |}</div>
 
 Below you see an example for a textfield definition
-<div style="overflow-x: auto;">```xml
+<div style="overflow-x: auto;">
+```xml
 <element name='Text Volume' type='TEXTFIELD' posx='left' posy='middle' width='%30' height='of:width:self' fontsize='%h20' caption='Volume' />
-```</div>
+```
+</div>

@@ -20,14 +20,20 @@ There are only a few attributes for the background widget.
 
 Below you see three examples for a background: One with a solid color, one with a dedicated picture as a background and one with the skin default background.
 
-<div style="overflow-x: auto;">```xml
+<div style="overflow-x: auto;">
+```xml
 <element name='Background Main Screen' type='BACKGROUND' picturenormal='$var(SKINPATH)/pics/background.jpg'>
-```</div>
+```
+</div>
 
-<div style="overflow-x: auto;">```xml
+<div style="overflow-x: auto;">
+```xml
 <element name="Background Main Screen" type="BACKGROUND" picturenormal="background">
-```</div>
+```
+</div>
 
-<div style="overflow-x: auto;">```xml
+<div style="overflow-x: auto;">
+```xml
 <element name='Background Main Screen' type='BACKGROUND' backgroundcolor="#ffffffff">
-```</div>
+```
+</div>

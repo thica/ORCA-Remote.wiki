@@ -143,6 +143,8 @@ e.g.: "(int)FFFF00{0:0>2x}"
 |}</div>
 
 A short example:
-<div style="overflow-x: auto;">```xml
+<div style="overflow-x: auto;">
+```xml
 <action name="" string="modifyvar" varname="DIMVALUE" operator="divide" parameter1="6.25"/>
-```</div>
+```
+</div>
