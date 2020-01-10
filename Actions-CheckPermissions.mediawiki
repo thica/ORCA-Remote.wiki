@@ -1,0 +1,11 @@
+[[https://github.com/thica/ORCA-Remote/blob/master/src/wikidoc/images/orca.png]]
+= checkpermissions =
+Checks, if ORCA has sufficient write access. This will be called on android
+This action will not modify the error code
+
+<div style="overflow:auto; ">
+{| border=1 class="wikitable"
+! align="left" | string
+|-
+|checkpermissions
+|}</div>

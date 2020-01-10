@@ -1,0 +1,15 @@
+[[https://github.com/thica/ORCA-Remote/blob/master/src/wikidoc/images/orca.png]]
+
+= blockgui =
+Blocks screen elements to react on touches. Helpful to ensure, that actions are finished and not interrupted by users touching screen elements
+This action will not modify the error code
+
+<div style="overflow:auto; ">
+{| border=1 class="wikitable"
+! align="left" | string
+|-
+|blockgui
+|-
+|status
+|0 or 1: 1=block the gui, 0 = unblock the gui
+|}</div>

@@ -1,0 +1,18 @@
+[[https://github.com/thica/ORCA-Remote/blob/master/src/wikidoc/images/orca.png]]
+
+= Unraid Simple =
+
+The unraid simple definition has only two function. It can power on or switch off the unraid server (NAS).
+As it uses Wake On Lan for Power On and Telnet to Power Off it might fit for other devices as well.
+Switch off is not fully reliable, but this is more an Unraid bug.
+
+Key features:
+* Works for large and small screen sizes and all orientations
+
+[[https://github.com/thica/ORCA-Remote/blob/master/src/definitions/unraid simple/wikidoc/unraid simple_main_large_landscape.png]]
+[[https://github.com/thica/ORCA-Remote/blob/master/src/definitions/unraid simple/wikidoc/unraid simple_main_large_portrait.png]]
+[[https://github.com/thica/ORCA-Remote/blob/master/src/definitions/unraid simple/wikidoc/unraid simple_main_small_landscape.png]]
+[[https://github.com/thica/ORCA-Remote/blob/master/src/definitions/unraid simple/wikidoc/unraid simple_main_small_portrait.png]]
+
+The main page in large screen and landscape mode
+

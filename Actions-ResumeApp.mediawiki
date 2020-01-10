@@ -1,0 +1,12 @@
+[[https://github.com/thica/ORCA-Remote/blob/master/src/wikidoc/images/orca.png]]
+
+= resumeapp =
+This helper function enable to resume the app, in case thhis event is not fired or is missed by the sstem
+This action will not modify the error code
+
+<div style="overflow:auto; ">
+{| border=1 class="wikitable"
+! align="left" | string
+|-
+|resumeapp
+|}</div>

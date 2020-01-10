@@ -1,0 +1,47 @@
+[[https://github.com/thica/ORCA-Remote/blob/master/src/wikidoc/images/orca.png]]
+
+= FHEM Example =
+
+The fhem example definition is more a showcase how to interact with a FHEM home automatisation server , rather than a ready to use definition. It defines 4 swiches and for dimmer slider and two group switches
+
+[[https://github.com/thica/ORCA-Remote/blob/master/src/definitions/fhem example/wikidoc/fhem example main.png]]
+
+This definition has the following capabilities
+
+<div style="overflow:auto; ">
+{| class="wikitable"
+! align="left" | Capability
+! align="left" | Description
+|-
+|Orientation
+|Landscape
+|-
+|Screen Size
+|
+* large / portrait
+|-
+|Interfaces
+|telnet
+|}</div>
+
+= Settings =
+
+This definition has the following settings:
+
+<div style="overflow:auto; ">
+{| class="wikitable"
+! align="left" | Setting
+! align="left" | Description
+|-
+|Label dimmer (1 to 4)
+|The (screen) label for the dimmer
+|-
+|FHEM label dimmer (1 to 4)
+|The fhem label for the dimmer
+|-
+|Label switch (1 to 4)
+|The (screen) label for the switch
+|-
+|FHEM label switch (1 to 4)
+|The fhem label for the switch
+|}</div>

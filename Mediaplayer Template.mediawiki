@@ -1,0 +1,6 @@
+[[https://github.com/thica/ORCA-Remote/blob/master/src/wikidoc/images/orca.png]]
+= mediaplayer_template =
+The mediaplayer template is a powerful template for for devices who can get controlled a mediaplayer, like TVs, cd-player, streaming boxes, ..
+
+Details to follow.
+

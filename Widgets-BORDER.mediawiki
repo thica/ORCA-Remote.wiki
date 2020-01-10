@@ -1,0 +1,28 @@
+[[https://github.com/thica/ORCA-Remote/blob/master/src/wikidoc/images/orca.png]]
+= BORDER =
+The border widget creates a colored border. You could specify the thickness of the border and the color
+There are only a few attributes for the border widget.
+
+The following attributes are additional attributes to common widget attributes
+<div style="overflow:auto; ">
+{| class="wikitable"
+! align="left" | Attribute
+! align="left" | Description
+|-
+|type
+|fixed: needs to be "BORDER". Capital letters!
+|-
+|backgroundcolor
+|The background color of the border in hexadecimal RGBA format. It has to start with a pound sign (eg: #ff00ffff). Please use only low capital chars.
+|-
+|linewidth
+|The width of the line, should be a percentage with the same systax os for the width attribute
+
+|}</div>
+
+Below you see an example for a rectangle
+<div style="overflow-x: auto;">
+```xml
+<element name="Border 1" type="BORDER" posx="%70" posy="%10" width="%8" height="of:width:self:*1.2"  backgroundcolor='#00FF0040'  />
+```
+</div>
