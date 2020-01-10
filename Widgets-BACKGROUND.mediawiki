@@ -1,4 +1,4 @@
-[[https://github.com/thica/ORCA-Remote/blob/master/src/wikidoc/images/orca.png]]
+[[https://github.com/thica/ORCA-Remote/blob/master/src/wikidoc/images/orca.png]]
 = BACKGROUND =
 The Background widget creates a background. You can either have a solid color as a background or a picture. Pictures are scaled to fit to the screen.     You can place the background widget everywhere in your page definition, but it is recommended, to place it as the first widget. You could add click/double click and wipe actions as well.
 There are only a few attributes for the background widget.
@@ -20,20 +20,20 @@ There are only a few attributes for the background widget.
 
 Below you see three examples for a background: One with a solid color, one with a dedicated picture as a background and one with the skin default background.
 
-<div style="overflow-x: auto;">
+<div style="overflow-x: auto;">
 ```xml
 <element name='Background Main Screen' type='BACKGROUND' picturenormal='$var(SKINPATH)/pics/background.jpg'>
-```
+```
 </div>
 
-<div style="overflow-x: auto;">
+<div style="overflow-x: auto;">
 ```xml
 <element name="Background Main Screen" type="BACKGROUND" picturenormal="background">
-```
+```
 </div>
 
-<div style="overflow-x: auto;">
+<div style="overflow-x: auto;">
 ```xml
 <element name='Background Main Screen' type='BACKGROUND' backgroundcolor="#ffffffff">
-```
+```
 </div>

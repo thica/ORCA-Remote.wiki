@@ -1,4 +1,4 @@
-[[https://github.com/thica/ORCA-Remote/blob/master/src/wikidoc/images/orca.png]]
+[[https://github.com/thica/ORCA-Remote/blob/master/src/wikidoc/images/orca.png]]
 = Ping =
 The Ping Interface is a very simple interface. If a command is send to the interface, it pings the device and will return the status in the INTERFACEERRORCODE_ping_{configname} variable. This will be done for any command, so there is no need for a codeset file. 0=ping OK, 1=Ping not OK
 

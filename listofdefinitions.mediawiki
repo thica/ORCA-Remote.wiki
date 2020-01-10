@@ -1,11 +1,11 @@
-[[https://github.com/thica/ORCA-Remote/blob/master/src/wikidoc/images/orca.png]]
+[[https://github.com/thica/ORCA-Remote/blob/master/src/wikidoc/images/orca.png]]
 
 * [[Userdescription Definition appfavorites_template|appfavorites_template]]
 * [[Userdescription Definition cmdfavorites_template|cmdfavorites_template]]
 * [[Userdescription Definition elv_max|elv max]]
+* [[Userdescription Definition fhem example|fhem example]]
 * [[Userdescription Definition mediaplayer_template|mediaplayer_template]]
 * [[Userdescription Definition mediaplayer_wizard|mediaplayer_wizard]]
-* [[Userdescription Definition fhem example|mediaplayer_wizard]]
 * [[Userdescription Definition onkyo AVR|onkyo AVR]]
 * [[Userdescription Definition philips hue|philips hue]]
 * [[Userdescription Definition showcase|showcase]]

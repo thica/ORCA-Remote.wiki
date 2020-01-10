@@ -1,4 +1,4 @@
-[[https://github.com/thica/ORCA-Remote/blob/master/src/wikidoc/images/orca.png]]
+[[https://github.com/thica/ORCA-Remote/blob/master/src/wikidoc/images/orca.png]]
 = discover =
 Discovers either a device for a configuration / Interface or discovers all. The host name must be "discover" and the device must not have been discovered previously.
 <div style="overflow:auto; ">
@@ -21,8 +21,8 @@ If gui set to 0, a silent discover is performed and the LASTERRORCoDE is set to 
 
 |}</div>
 A short example:
-<div style="overflow-x: auto;">
+<div style="overflow-x: auto;">
 ```xml
 <action string="discover" />
-```
+```
 </div>

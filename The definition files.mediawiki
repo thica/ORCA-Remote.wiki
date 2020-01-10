@@ -1,4 +1,4 @@
-[[https://github.com/thica/ORCA-Remote/blob/master/src/wikidoc/images/orca.png]]
+[[https://github.com/thica/ORCA-Remote/blob/master/src/wikidoc/images/orca.png]]
 
 = Overview =
 
@@ -7,7 +7,7 @@ The definition file is the core component of your remote setup. A definition is 
 A typical definition file has two sections: the
 <def_parameter> section and the <pages> section: Below an example of a definition xml file:
 
-<div style="overflow-x: auto;">
+<div style="overflow-x: auto;">
 ```xml
 <?xml version="1.0" encoding="UTF-8"?>
 <orca>
@@ -90,7 +90,7 @@ A typical definition file has two sections: the
 </entry>
 </repositorymanager>
 </orca>
-```
+```
 </div>
 
 = Using xml includes  =
@@ -155,7 +155,7 @@ This section starts the definition of all your pages. Please note: You need to d
 
 Each page description has two sections. One section describes some common parameter for this section, the other section describes the elements to place on the page. A page description could like the example below.
 
-<div style="overflow-x: auto;">
+<div style="overflow-x: auto;">
 ```xml
 <page name='Page_Activities'>
 <page_parameter>
@@ -168,7 +168,7 @@ Each page description has two sections. One section describes some common parame
 </element>
 <element name='Button Settings' type='BUTTON'  posx='13230'   posy='top'      width='3000' height='840'  picturenormal='$var(SKINPATH)/pics/button wide large*.png' action='Show Page' par1='settings' fontsize='300' textcolor='#000000ff' caption='$lvar(2002)'/>
 </elements>
-</page>```
+</page>```
 </div>
 
 === Section: page_parameter ===
@@ -236,13 +236,13 @@ The following example defines two settings for the XBMC definition.
 The first setting is a boolean setting, which sets the showxbmcpowerbuttons variable to 0 or 1
 The second setting is a options setting, which sets the xbmcpowerdownaction variable to one of the given string values.
 
-<div style="overflow-x: auto;">
+<div style="overflow-x: auto;">
 ```xml
 <settings>
 <setting title="$lvar(10500)" desc="$lvar(10501)" var="showxbmcpowerbuttons" type="bool" default="1" />
 <setting title="$lvar(10502)" desc="$lvar(10503)" var="xbmcpowerdownaction" type="scrolloptions" default="Exit" options='"Exit","Suspend","Hibernate","Reboot","Poweroff"'/>
 </settings>
-```
+```
 </div>
 
 The following attributes are available to define settings

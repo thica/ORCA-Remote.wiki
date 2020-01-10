@@ -1,4 +1,4 @@
-[[https://github.com/thica/ORCA-Remote/blob/master/src/wikidoc/images/orca.png]]
+[[https://github.com/thica/ORCA-Remote/blob/master/src/wikidoc/images/orca.png]]
 
 = ForIn =
 Loops through an array of custom vars
@@ -14,9 +14,6 @@ Loops through an array of custom vars
 |varname
 |Variable name to loop through (without brackets)
 |-
-|dstvarname
-|DestVarName for each element
-|-
 |level
 |the bracket level to use (from left), 1 = leftmost
 |-
@@ -27,10 +24,10 @@ Loops through an array of custom vars
 |Break Var to exit the loop, set to 1 to exit the forin loop
 |}</div>
 A short example:
-<div style="overflow-x: auto;">
+<div style="overflow-x: auto;">
 ```xml
-<action name="loop through vars" string="forin" varname="myarray[]" dstvarname="elementname" level="1" actionname="fkt dosomething"/>
-```
+<action name="loop through vars" string="forin" varname="myarray[]"  level="1" actionname="fkt dosomething"/>
+```
 </div>
 
 Given, you have the following var array
@@ -39,18 +36,18 @@ myarray[1] = "Apple"
 myarray[2] = "Orange"
 myarray[3] = "Cherry"
 
-This will create the following subvars for the first iteration
+This will create the following pars for the first iteration
 
 Varname:
-elementname_value    = "Apple"
-elementname_var      = "myarray[1]"
-elementname_varcore  = "myarray"
-elementname_index    = "1"
+$par(forin_value)    = "Apple"
+$par(forin_var)      = "myarray[1]"
+$par(forin_varcore)  = "myarray"
+$par(forin_index)    = "1"
 
-<div style="overflow-x: auto;">
+<div style="overflow-x: auto;">
 ```xml
 <action name="loop through vars" string="forin" varname="myarray[1]_subelement[]" dstvarname="elementname" level="2" actionname="fkt dosomething"/>
-```
+```
 </div>
 
 Given, you have the following var array
@@ -62,11 +59,11 @@ myarray[2]_sublement[1] = "Green Orange"
 myarray[2]_sublement[2] = "Orange Orange"
 myarray[3]_sublement[1] = "Small Cherry"
 
-This will create the following subvars for the second iteration. Note, it will iterate onlky through the Apples, not through the oranges
+This will create the following subvars for the second iteration. Note, it will iterate only through the Apples, not through the oranges
 
 Varname:
-elementname_value    = "Red Apple"
-elementname_var      = "myarray[1]_sublement[2]"
-elementname_varcore  = "myarray[1]_sublement"
-elementname_index    = "2"
+$par(forin_value)    = "Red Apple"
+$par(forin_var)      = "myarray[1]_sublement[2]"
+$par(forin_varcore)  = "myarray[1]_sublement"
+$par(forin_index)    = "2"
 

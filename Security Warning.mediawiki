@@ -1,4 +1,4 @@
-[[https://github.com/thica/ORCA-Remote/blob/master/src/wikidoc/images/orca.png]]
+[[https://github.com/thica/ORCA-Remote/blob/master/src/wikidoc/images/orca.png]]
 You need to be aware, that ORCA is dynamical loading python code for interfaces and scripts that will be excecuted. This is a potential risk for backdoor trojans to get access to your system. To minimize risk, please follow some guidelines:
 
 * Never load the Orca packages from other locations then the official download links.

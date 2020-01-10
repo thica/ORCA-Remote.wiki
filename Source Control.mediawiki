@@ -1,4 +1,4 @@
-[[https://github.com/thica/ORCA-Remote/blob/master/src/wikidoc/images/orca.png]]
+[[https://github.com/thica/ORCA-Remote/blob/master/src/wikidoc/images/orca.png]]
 
 The sources are available on [https://github.com/thica/ORCA-Remote Github]. Branches are named to city names of capitals, so we start with "Amsterdam".
 

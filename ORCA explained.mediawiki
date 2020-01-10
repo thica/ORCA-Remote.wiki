@@ -1,4 +1,4 @@
-[[https://github.com/thica/ORCA-Remote/blob/master/src/wikidoc/images/orca.png]]
+[[https://github.com/thica/ORCA-Remote/blob/master/src/wikidoc/images/orca.png]]
 =What is ORCA=
 * ORCA stands for Open Remote Control Application.
 * ORCA is designed as an Open Source Framework to provide Remote Control Capabilities

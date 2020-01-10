@@ -1,4 +1,4 @@
-[[https://github.com/thica/ORCA-Remote/blob/master/src/wikidoc/images/orca.png]]
+[[https://github.com/thica/ORCA-Remote/blob/master/src/wikidoc/images/orca.png]]
 = ANCHOR =
 The anchor widget has not a screen representation. It is used to create a virtual rectangle, where you can place widgets into. All widget coordinates are relative to the anchor position.
 
@@ -14,10 +14,10 @@ There is only one additional attribute to common widget attributs
 |}</div>
 
 Below you see an example for an anchor
-<div style="overflow-x: auto;">
+<div style="overflow-x: auto;">
 ```xml
 <element name='Anchor Left Buttons' type='ANCHOR' posx='%10' posy='of:totop:Anchor BottomGap' width='%19'  height='of:width:self:*2.8' >
 <xi:include href="$var(DEFINITIONPATH)/block_buttons_left.xml" parse="xml" />
 </element>
-```
+```
 </div>

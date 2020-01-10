@@ -1,4 +1,4 @@
-[[https://github.com/thica/ORCA-Remote/blob/master/src/wikidoc/images/orca.png]]
+[[https://github.com/thica/ORCA-Remote/blob/master/src/wikidoc/images/orca.png]]
 = addgesture =
 Adds a gesture to the background or a widget. Currently no widgets are supported, but you can add gestures to the background. You can add multiple gestures. For backgrounds , you should add gestures in the pagestartactions for the specific page. You can not assign gestures in the appstart or definitionstart sections. You can set the Interface / Configuration name as well.
 
@@ -21,8 +21,8 @@ Adds a gesture to the background or a widget. Currently no widgets are supported
 |}</div>
 
 A short example:
-<div style="overflow-x: auto;">
+<div style="overflow-x: auto;">
 ```xml
 <action name="" string="addgesture" widgetname="Background" gesturename="$var($dvar(definition_alias_mediaplayer_template)_GESTURENAME[9])"    actionname="$var($dvar(definition_alias_mediaplayer_template)_GESTUREACTION[9])"  interface="$var($dvar(definition_alias_mediaplayer_template)_INTERFACE_MAIN)" configname="$var($dvar(definition_alias_mediaplayer_template)_CONFIGNAME_MAIN)" condition="$var($dvar(definition_alias_mediaplayer_template)_GESTUREACTION[9])!=NoAction"/>
-```
+```
 </div>

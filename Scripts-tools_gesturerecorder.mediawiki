@@ -1,4 +1,4 @@
-[[https://github.com/thica/ORCA-Remote/blob/master/src/wikidoc/images/orca.png]]
+[[https://github.com/thica/ORCA-Remote/blob/master/src/wikidoc/images/orca.png]]
 = Tool to Record Gestures =
 
 This tools add a gesture recorder to ORCA. Will be added to the Tools section of the settings

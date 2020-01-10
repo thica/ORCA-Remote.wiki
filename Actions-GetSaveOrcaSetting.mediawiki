@@ -1,4 +1,4 @@
-[[https://github.com/thica/ORCA-Remote/blob/master/src/wikidoc/images/orca.png]]
+[[https://github.com/thica/ORCA-Remote/blob/master/src/wikidoc/images/orca.png]]
 = getsaveorcasetting =
 Reads or write a parameter from or into the definition.ini file or the ORCA ini file
 
@@ -23,8 +23,8 @@ Reads or write a parameter from or into the definition.ini file or the ORCA ini 
 |Doesn't write the setting immediatly. Helpful for bulk operations
 |}</div>
 A short example:
-<div style="overflow-x: auto;">
+<div style="overflow-x: auto;">
 ```xml
 <action name="" string="getsaveorcasetting" configtype="$var(DEFINITIONNAME)" varname="$dvar(definition_alias_enigma2)_GETCURRENTVOL" varvalue="1" />
-```
+```
 </div>

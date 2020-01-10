@@ -1,4 +1,4 @@
-[[https://github.com/thica/ORCA-Remote/blob/master/src/wikidoc/images/orca.png]]
+[[https://github.com/thica/ORCA-Remote/blob/master/src/wikidoc/images/orca.png]]
 = getinterfacesetting =
 Reads a parameter from the interface.ini file. Important: You can't use this command in the appstart actions.
 <div style="overflow:auto; ">
@@ -22,8 +22,8 @@ Reads a parameter from the interface.ini file. Important: You can't use this com
 |Destination var
 |}</div>
 A short example:
-<div style="overflow-x: auto;">
+<div style="overflow-x: auto;">
 ```xml
 <action name="" string="getinterfacesetting" interfacename="eiscp" configname="myconfig" varname="uHost" retvar="DISCOVERHOST"/>
-```
+```
 </div>

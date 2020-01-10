@@ -1,4 +1,4 @@
-[[https://github.com/thica/ORCA-Remote/blob/master/src/wikidoc/images/orca.png]]
+[[https://github.com/thica/ORCA-Remote/blob/master/src/wikidoc/images/orca.png]]
 = enabletransmitterpicture =
 Shows the Transmitterpicture. ORCA shows the transmitterpicture by default, if a command if send to an interface. There is no need to call it manually, but you can do so if required.
 
@@ -11,8 +11,8 @@ Shows the Transmitterpicture. ORCA shows the transmitterpicture by default, if a
 |enabletransmitterpicture
 |}</div>
 A short example:
-<div style="overflow-x: auto;">
+<div style="overflow-x: auto;">
 ```xml
 <action name="" string="enabletransmitterpicture" />
-```
+```
 </div>

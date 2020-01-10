@@ -1,4 +1,4 @@
-[[https://github.com/thica/ORCA-Remote/blob/master/src/wikidoc/images/orca.png]]
+[[https://github.com/thica/ORCA-Remote/blob/master/src/wikidoc/images/orca.png]]
 = eiscp =
 The eiscp interface sends commands via TCP to a ONKYO device (receivers, amps,..). The EISCP protocol is a proprietary protocol from ONKYO, the command set is huge. The full command set is implemented (not tested) using the ONKYO codeset file.
 The eiscp interface supports auto detection of your ONKYO device. This is the default setting (host=discover). You can also configure a specific IP address to target a specific ONKYO device, in case you have several of them.
@@ -11,7 +11,7 @@ The eiscp interface supports triggers. The main command (3 char string) is used 
 Some common trigger and varlink examples:
 Note: the varlink names will be computed by the varnames given by "IFA" and "IFV" for the audio and video information.
 
-<div style="overflow-x: auto;">
+<div style="overflow-x: auto;">
 ```xml
 <action name="Add Trigger Subwoofer Volume"  string="addtrigger"  triggername ="SWL" actionname="trigger_on_subwoofervolume"  retvar="subwoofervolume"    interface="eiscp" configname="ONKYO"/>
 <action name="Add Trigger Center Volume"     string="addtrigger"  triggername ="CTL" actionname="trigger_on_centervolume"     retvar="centervolume"       interface="eiscp" configname="ONKYO"/>
@@ -41,7 +41,7 @@ Note: the varlink names will be computed by the varnames given by "IFA" and "IFV
 <action name=""                              string="addvarlink"  varname="videoinfo_video_output_color"       linktype="widget" widgetname="VideoInfo Textvalue Output Color" />
 <action name=""                              string="addvarlink"  varname="videoinfo_video_output_bits"        linktype="widget" widgetname="VideoInfo Textvalue Output Bits" />
 <action name=""                              string="addvarlink"  varname="videoinfo_video_output_effect"      linktype="widget" widgetname="VideoInfo Textvalue Output Effect" />
-```
+```
 </div>
 
 The settings are self explained, please use "discover" as a host name (default setting), if you want the interface to discover your ONKYO device.

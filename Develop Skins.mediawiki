@@ -1,4 +1,4 @@
-[[https://github.com/thica/ORCA-Remote/blob/master/src/wikidoc/images/orca.png]]
+[[https://github.com/thica/ORCA-Remote/blob/master/src/wikidoc/images/orca.png]]
 = Overview =
 
 A skin definines some main attributes of the visual and accustical represenation of your remote:
@@ -105,9 +105,9 @@ The following attributes are used to define attributes
 |-
 |name
 |The name of the attribute, can be one of the following names:
-* fontcolor button
-* fontcolor text
-* fontcolor file
+* color font button
+* color font text
+* color font file
 * defaultfont
 |-
 |file
@@ -117,7 +117,7 @@ The following attributes are used to define attributes
 = Example =
 
 Below you see an example for a skin definition
-<div style="overflow-x: auto;">
+<div style="overflow-x: auto;">
 ```xml
 
 <?xml version="1.0" encoding="utf-8"?>
@@ -182,11 +182,12 @@ Below you see an example for a skin definition
 <pic name="bulb on" file="$var(SKINPATH)/pics/devices/bulb on.png" />
 </pics>
 <attributes>
-<attribute name="fontcolor button" att="#000000ff" />
-<attribute name="fontcolor text" att="#000000ff" />
-<attribute name="fontcolor file" att="#ff0000ff" />
+<attribute name="color font button" att="#000000ff" />
+<attribute name="color font text" att="#000000ff" />
+<attribute name="color font file" att="#ff0000ff" />
+<attribute name="color border" att="#ff0000ff" />
 <attribute name="defaultfont" att="Font1"/>
 </attributes>
 </skin>
-```
+```
 </div>

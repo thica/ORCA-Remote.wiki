@@ -1,4 +1,4 @@
-[[https://github.com/thica/ORCA-Remote/blob/master/src/wikidoc/images/orca.png]]
+[[https://github.com/thica/ORCA-Remote/blob/master/src/wikidoc/images/orca.png]]
 = cec_rpi =
 CEC Control using the Raspberry PI. This interface sends command to the Raspberry PI CEC interface. Main purpose is to poweron or poweroff devices, but it supports the whole set of CEC commands. The interface s based on the TELNET interface, so all parameters from the telnet interface apply. In addition, the following parameters can be configured
 
@@ -39,7 +39,7 @@ You need to define the codeset filename, which contains the command set for your
 
 A  codeset file could look like that (shortened version):
 
-<div style="overflow-x: auto;">
+<div style="overflow-x: auto;">
 ```xml
 <codeset>
 <action string="codeset" name="power_off"    waitforresponse='0' cmd='echo "tx $cvar(TARGET) 36" | cec-client -s\r\n' />
@@ -57,7 +57,7 @@ A  codeset file could look like that (shortened version):
 <action string="codeset" name='up'           waitforresponse='0' cmd='echo "tx $cvar(TARGET) 44 01" | cec-client -s\r\n' />
 <action string="codeset" name='down'         waitforresponse='0' cmd='echo "tx $cvar(TARGET) 44 02" | cec-client -s\r\n' />
 </codeset>
-```
+```
 </div>
 
 {| class="wikitable"

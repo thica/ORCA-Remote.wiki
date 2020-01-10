@@ -1,4 +1,4 @@
-[[https://github.com/thica/ORCA-Remote/blob/master/src/wikidoc/images/orca.png]]
+[[https://github.com/thica/ORCA-Remote/blob/master/src/wikidoc/images/orca.png]]
 = ENIGMA Helper =
 
 This is a helper script for Enigma commands
@@ -23,13 +23,16 @@ This is a helper script for Enigma commands
 |For assign_channels, parse_services: The config name for the Enigma2 Control
 |-
 |force
-|For assign_channels: 0/1 Replace all (1) of only unconfigured channels (with name "discover"
+|For assign_channels: 0/1 Replace all (1) of only unconfigured channels (with name "discover")
 |-
 |retvar
 |for get_channelreference: The var name for the result (the reference)
 |-
 |channelnum
 |for get_channelreference: The channelnum to get the reference for
+|-
+|logopackfoldername
+|For assign_channels: the name of the folder (only the folder name, not the fullpath) in "recources" , below "tvlogos"
 |}</div>
 
 Remarks:

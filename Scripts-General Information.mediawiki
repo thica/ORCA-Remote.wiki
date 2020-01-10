@@ -1,4 +1,4 @@
-[[https://github.com/thica/ORCA-Remote/blob/master/src/wikidoc/images/orca.png]]
+[[https://github.com/thica/ORCA-Remote/blob/master/src/wikidoc/images/orca.png]]
 = General information about scripts =
 
 Scripts can add additional functions to ORCA. In a simple view, you call a script by an action, and the script (optional) returns the result. Some scripts are used by ORCA itself, eg. some interfaces uses some discover scripts.
@@ -7,11 +7,13 @@ Standard scripts are
 * [[Scripts-Discover-EISCP|Discover EISCP]]
 * [[Scripts-Discover-ELVMAX|Discover ELVMAX]]
 * [[Scripts-Discover-Enigma|Discover Enigma]]
+* [[Scripts-Discover-Enigma|Discover Enigma]]
 * [[Scripts-Discover-iTach|Discover Itach]]
 * [[Scripts-Discover-Kira|Discover Kira]]
 * [[Scripts-Discover-UPNP|Discover UPNP]]
 * [[Scripts-helper_enigma|Helper Script Autoconfig Enigma channels]]
 * [[Scripts-helper_hue|Helper Script Evaluate HUE Status]]
+* [[Scripts-CreateTvLogos|Helper Script to create TV logos]]
 * [[Scripts-keyhandler_debug|Script Key Debugger]]
 * [[Scripts-keyhandler_symbols|Script Key Symbols]]
 * [[Scripts-system_debuglogger|Script System Debuglogger]]

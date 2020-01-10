@@ -1,4 +1,4 @@
-[[https://github.com/thica/ORCA-Remote/blob/master/src/wikidoc/images/orca.png]]
+[[https://github.com/thica/ORCA-Remote/blob/master/src/wikidoc/images/orca.png]]
 Actions are one of the core components of ORCA. Actions can be trigered by buttons, at startup of Orca, or by interfaces. By using actions, you can show pages on the screen, send commandos to interfaces or change the style of Textfields. You can combine actions to macro style command sets, call them like functions, and execute them based on options. There is a set of standard commands available, which you can extend by (your) custom commands.
 
 * [[Actions-Commands|Action Commands and Options]]

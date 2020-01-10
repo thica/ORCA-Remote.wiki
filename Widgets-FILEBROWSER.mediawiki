@@ -1,4 +1,4 @@
-[[https://github.com/thica/ORCA-Remote/blob/master/src/wikidoc/images/orca.png]]
+[[https://github.com/thica/ORCA-Remote/blob/master/src/wikidoc/images/orca.png]]
 = FILEBROWSER =
 
 The button widget lets the user select a file or folder
@@ -24,8 +24,8 @@ The following attributes are additional attributes to common widget attributes
 
 
 Below you see an example for a filebrowser widget
-<div style="overflow-x: auto;">
+<div style="overflow-x: auto;">
 ```xml
 <element name="FileBrowser" type="FILEBROWSER"  dirselect="1" action="Fkt Import_Export" actioncancel="gotosettingspage"/>
-```
+```
 </div>

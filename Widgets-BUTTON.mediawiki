@@ -1,4 +1,4 @@
-[[https://github.com/thica/ORCA-Remote/blob/master/src/wikidoc/images/orca.png]]
+[[https://github.com/thica/ORCA-Remote/blob/master/src/wikidoc/images/orca.png]]
 = BUTTON =
 
 The button widget is one of the core widgets. If you press a button, an action is triggered
@@ -29,10 +29,10 @@ The following attributes are additional attributes to common widget attributes a
 There is a convinience function for defining pictures: If the picturenormal ends with an asterix "*", the strings " normal" and "pressed" will be added to define the full standard and the full pressed picture file name.
 
 Below you see an example for a button widget
-<div style="overflow-x: auto;">
+<div style="overflow-x: auto;">
 ```xml
 <element name='Button Channel Up' type='BUTTON' posx='%5' posy='of:bottom:Anchor Gap Media Circle' width='%20' height='of:width:self' picturenormal='button round*' action='Send Page Up' fontsize='%h50'  caption='icon:osd_next' />
-```
+```
 </div>
 
 Some examples for buttons (taken from the silver_hires skin)

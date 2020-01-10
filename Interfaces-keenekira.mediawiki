@@ -1,4 +1,4 @@
-[[https://github.com/thica/ORCA-Remote/blob/master/src/wikidoc/images/orca.png]]
+[[https://github.com/thica/ORCA-Remote/blob/master/src/wikidoc/images/orca.png]]
 = Keene Kira =
 The Keene Kira product family allows you to send infrared commands to your devices, based on commands, that they receive via the network. The Kira interface sends commands via TCP to a Kira gateway, which then passes the infrared commands to your devices.
 The Keene Kira interface sends commands via TCP to an Keene Kira gateway, which then passes the infrared commands to your devices.
@@ -39,7 +39,7 @@ You need to define the codeset filename, which contains the command set for your
 
 A simple codeset file could look like that:
 
-<div style="overflow-x: auto;">
+<div style="overflow-x: auto;">
 ```xml
 <?xml version='1.0' encoding='UTF-8'?>
 <codeset>
@@ -48,7 +48,7 @@ A simple codeset file could look like that:
 <code action="up" cmd="K 2640 0104 030C 0104 0326 0104 071C 0104 071C 0104 0326 0104 071C 0104 071C 0104 0326 0104 030C 0104 0326 0104 071C 0104 030C 0104 0736 0104 030C 0104 0326 0104 AC26 0104 0326 0104 030C 0104 0736 0104 071C 0104 030C 0104 0326 0104 030C 0104 071C 0104 0736 0104 071C 0104 0326 0104 071C 0104 030C 0104 0736 0104 071C 0104 AC40 0104 030C 0104 0326 0104 071C 0104 0736 0104 030C 0104 071C 0104 0736 0104 030C 0104 030C 0104 0326 0104 071C 0104 0326 0104 071C 0104 030C 0104 0326 0104 AC40 0104 030C 0104 030C 0104 0736 0104 071C 0104 0326 0104 030C 0104 030C 0104 0736 0104 071C 0104 071C 0104 0326 0104 071C 0104 0326 0104 071C 0104 071C 0104 2000" type="string" />
 <code action="down" cmd="K 2620 0104 030C 0104 0326 0104 071C 0104 071C 0104 0326 0104 030C 0104 030C 0104 0736 0104 030C 0104 0326 0104 071C 0104 030C 0104 0736 0104 030C 0104 0326 0104 AC26 0104 0326 0104 030C 0104 0736 0104 071C 0104 030C 0104 0736 0104 071C 0104 030C 0104 0736 0104 071C 0104 0326 0104 071C 0104 030C 0104 0736 0104 071C 0104 2000" type="string" />
 <code action="left" cmd="K 2620 0104 030C 0104 0326 0104 071C 0104 071C 0104 0326 0104 071C 0104 071C 0104 0736 0104 071C 0104 0736 0104 071C 0104 071C 0104 0326 0104 030C 0104 0326 0104 AC26 0104 0326 0104 030C 0104 0736 0104 071C 0104 030C 0104 0326 0104 030C 0104 030C 0104 0326 0104 030C 0104 0326 0104 030C 0104 071C 0104 0736 0104 071C 0104 2000" type="string" />
-</codeset>```
+</codeset>```
 </div>
 
 

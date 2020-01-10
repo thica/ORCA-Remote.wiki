@@ -1,4 +1,4 @@
-[[https://github.com/thica/ORCA-Remote/blob/master/src/wikidoc/images/orca.png]]
+[[https://github.com/thica/ORCA-Remote/blob/master/src/wikidoc/images/orca.png]]
 = Showcase =
 The Showcase definition is an example definition which shows most of the ORCA capabilities. It does not have any remote control functions. This is more for developers to figure out the capabilties of ORCA and how to use them.
 

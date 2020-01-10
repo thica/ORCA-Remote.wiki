@@ -1,4 +1,4 @@
-[[https://github.com/thica/ORCA-Remote/blob/master/src/wikidoc/images/orca.png]]
+[[https://github.com/thica/ORCA-Remote/blob/master/src/wikidoc/images/orca.png]]
 = RemoteGhost =
 The RemoteGhost interface sends commands via TCP to EventGhost. You can pass events, keyboard strokes and mouse clicks. The interface support several actions/commands, so you need to customize two files to make it work for your environment. The RemoteGhost interface is bi-directional, so you can set triggers based on EventGhost log outputs.
 = Settings =
@@ -26,7 +26,7 @@ The host parameter defines the host name or IP address of the device you want to
 
 A simple codeset file could look like that:
 
-<div style="overflow-x: auto;">
+<div style="overflow-x: auto;">
 ```xml
 <?xml version="1.0" encoding="UTF-8"?>
 <codeset>
@@ -78,7 +78,7 @@ A simple codeset file could look like that:
 <code action="previous_chapter" type="key" cmd="]" />
 <code action="test" type="macro" cmd="Start Winamp" />
 </codeset>
-```
+```
 </div>
 
 

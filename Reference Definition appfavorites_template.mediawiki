@@ -1,8 +1,10 @@
-[[https://github.com/thica/ORCA-Remote/blob/master/src/wikidoc/images/orca.png]]
+[[https://github.com/thica/ORCA-Remote/blob/master/src/wikidoc/images/orca.png]]
+
+= Overview =
 
 This template definition provides the settings and elements to start applications. Please notice, that the left and right blocks and the screenshot below are defined to use them in your definition (landscape and portrait mode). There are popups defined as well.
 
-[[https://github.com/thica/ORCA-Remote/blob/master/src/definitions/cmdfavorites_template/wikidoc/appfavorites_main.png]]
+[[https://github.com/thica/ORCA-Remote/blob/master/src/definitions/appfavorites_template/wikidoc/appfavorites_main.png]]
 
 This definition has the following capabilities
 
@@ -59,7 +61,7 @@ The following default vars are defined (which fits to android devices). This may
 
 You can import the definition by using the following syntax in your definition.xml
 
-<div style="overflow-x: auto;">
+<div style="overflow-x: auto;">
 ```xml
 
 <def_parameter>
@@ -76,7 +78,7 @@ alias           ="$dvar(definition_alias_appfavorites_template)"
 definitionvars  ='{"definition_alias_appfavorites_template":"$dvar(definition_alias_appfavorites_template)"}'>appfavorites_template</definition>
 </definitionimports>
 
-```
+```
 </div>
 
 = Elements =
@@ -87,12 +89,12 @@ The following elements are defined to use:
 
 Usual you can load the blocks using the the following code fragment as an example:
 
-<div style="overflow-x: auto;">
+<div style="overflow-x: auto;">
 ```xml
 <element name='Anchor App Buttons' type='ANCHOR' posx='%97' posy='of:totop:Anchor BottomGap' width='%35' height='of:width:self' >
 <xi:include href="$var(DEFINITIONPATH[appfavorites_template])/block_buttons_appstart.xml" parse="xml"  />
 </element>
-```
+```
 </div>
 
 = Button Actions =

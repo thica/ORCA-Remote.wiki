@@ -1,4 +1,4 @@
-[[https://github.com/thica/ORCA-Remote/blob/master/src/wikidoc/images/orca.png]]
+[[https://github.com/thica/ORCA-Remote/blob/master/src/wikidoc/images/orca.png]]
 = System Debugging extension for Logfiles=
 
 This is a helper script to add debug information to the ORCA logfiles. Normally not available in the final release

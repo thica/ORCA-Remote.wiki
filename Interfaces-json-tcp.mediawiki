@@ -1,4 +1,4 @@
-[[https://github.com/thica/ORCA-Remote/blob/master/src/wikidoc/images/orca.png]]
+[[https://github.com/thica/ORCA-Remote/blob/master/src/wikidoc/images/orca.png]]
 = json-tcp =
 The json TCP interface sends json commands via TCP to a device. It has been designed to control Kodi, but there are Kodi specifics in the interface. This is a bi-directional interface, which means, that the interface can read information using json as well and can set variables based on json responses.
 
@@ -58,7 +58,7 @@ You need to define the codeset filename, which contains the command set for your
 
 A codeset file could look like that (shortened version):
 
-<div style="overflow-x: auto;">
+<div style="overflow-x: auto;">
 ```xml
 <?xml version='1.0' encoding='UTF-8'?>
 <!-- Translates Orca Actions to Interface Commands action = Orca Action String -->
@@ -68,7 +68,7 @@ A codeset file could look like that (shortened version):
 <!-- KEYCODE_DPAD_XXXX -->
 <action string="codeset" name='left' waitforresponse='0' cmd='Shell' params="input keyevent 21" />
 </codeset>
-```
+```
 </div>
 
 {| class="wikitable"
