@@ -4,3 +4,6 @@ The mediaplayer template is a powerful template for for devices who can get cont
 
 Details to follow.
 
+Technical references of the mediaplayer wizard templates:
+* [[Reference Mediaplayer template android_adb|android_adb]]
+

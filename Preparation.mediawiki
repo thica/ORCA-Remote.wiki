@@ -5,5 +5,5 @@ ORCA can be either used with preconfigured definitions, or you can create your o
 Never customize the default definitions or other provided definition sets, always work on a copy.
 
 Validate which interfaces you need to control your equipment. Make sure, if possible, that your communication hardware works in principle. For Lan2IR converter, there are tools from the vendor to setup the hardware, for other interfaces you might need to open ports on your firewall.
-Look into the forum, if somebody uploaded an codeset file for your equipment, this will save work.
+Look into the [https://github.com/thica/ORCA-Remote/discussions GitHub discussions], if somebody already shared a codeset file for your equipment, this will save work.
 

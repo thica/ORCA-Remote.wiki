@@ -2,5 +2,6 @@
 
 
 
+* [[Userdescription Mediaplayer Template Enigma2|Enigma 2]]
 * [[Userdescription Mediaplayer Template android_adb|android_adb]]
 

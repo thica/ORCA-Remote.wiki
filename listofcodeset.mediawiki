@@ -8,7 +8,7 @@
 * [[Userdescription codeset elv_max|elv_max (ELV/EQ3)]]
 * [[Userdescription codeset infrared_ccf_AQUOSV1SIMPLE|infrared_ccf_AQUOSV1SIMPLE]]
 * [[Userdescription codeset infrared_ccf_DENON RC 1099|infrared_ccf_DENON RC 1099]]
-* [[Userdescription codeset infrared_ccf_MCE|infrared_ccf_DENON RC 1099]]
+* [[Userdescription codeset infrared_ccf_MCE|infrared_ccf_MCE]]
 * [[Userdescription codeset infrared_OCTAGON 1018 HD|infrared_ccf_OCTAGON 1018 HD]]
 * [[Userdescription codeset velux_kix300|velux_kix300]]
 
