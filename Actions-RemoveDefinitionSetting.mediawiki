@@ -8,7 +8,7 @@ This function removes either
 * a set of settings which are identified by the title of the section
 * all settings of a definition
 
-This function is usefull, when you import a definition with it's settings, but not all settings apply to the parent setting. Remarks: Using this function will replace all variable names in the settings at this time.
+This function is useful, when you import a definition with it's settings, but not all settings apply to the parent setting. Remarks: Using this function will replace all variable names in the settings at this time.
 
 <div style="overflow:auto; ">
 {| class="wikitable"

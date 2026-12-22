@@ -5,9 +5,10 @@ Modifies an existing variable. This is an inplace modification, so the given var
 "Lowercase","Uppercase","Trim" works on string variables
 "Concatenate" , "Getpart", "Format" works on all variable types
 "Getlen" and "Find" are the only sub action, that will not modify the var, it will return the result in a different var
-"Load" and "Save" are options to create persistant variables. You can sav a variable value and reload the value at the next application start.
+"Load" and "Save" are options to create persistent variables. You can sav a variable value and reload the value at the next application start.
 Some note on "Getpart", which is to extract a part of string from a string. It follows python rules (eg.: string[start:end]) where start or end could be empty
-Fromvar converts a variable name into its variable value
+"Fromvar" converts a variable name into its variable value.
+"Exists" checks if the variable exist or if a function name with the variable name exists
 
 <div style="overflow:auto; ">
 {| class="wikitable"
@@ -39,6 +40,7 @@ Fromvar converts a variable name into its variable value
 * "concatenate"
 * "getpart"
 * "format"
+* "totime"
 * "getlen"
 * "find"
 * "power"
@@ -54,6 +56,8 @@ Fromvar converts a variable name into its variable value
 * "tovar"
 * "addtoarray"
 * "removefromarray"
+* "converttoarray"
+* "regex_sub"
 * "exists"
 |}</div>
 
@@ -108,7 +112,13 @@ Remarks on some operators
 |format
 |The format string, following the python string.format syntax
 e.g.: "(int)FFFF00{0:0>2x}"
+Prefix (hms): the value is in seconds, the format gets {0} total hours, {1} minutes, {2} seconds, {3} days, {4} hours of the day (0-23)
+e.g.: "(hms){0}:{1:02}:{2:02}" formats 75 as 0:01:15, "(hms){3}d {4:02}:{1:02}:{2:02}" formats 93785 as 1d 02:03:05
 |
+|totime
+|The format string for the python datetime.datetime.strptime function
+e.g.: "%Y-%m-%dT%H:%M:%SZ"
+| Time offset (milliseconds of no unit given)
 |-
 |round
 |The rounding position (eg 0=round to int)
@@ -137,6 +147,14 @@ e.g.: "(int)FFFF00{0:0>2x}"
 |removefromarray
 |The var value to be removed
 |
+|-
+|converttoarray
+|The seperator for the array values
+|
+|-
+|regex_sub
+|The regex string to apply to the var, for substitution
+|The substitute string
 |-
 |exist
 |The var name to return, if the var exists (0/1)

@@ -5,6 +5,8 @@ Please refer to the details of the following pre defined definitions. This is ai
 * [[Reference Definition appfavorites_template|appfavorites_template]]
 * [[Reference Definition cmdfavorites_template|cmdfavorites_template]]
 * [[Reference Definition elv max|elv max]]
+* [[Reference Definition elv max|elv max]]
+* [[Reference Definition elv max|elv max]]
 * [[Reference Definition fhem example|fhem example]]
 * [[Reference Definition mediaplayer_template|mediaplayer_template]]
 * [[Reference Definition mediaplayer_wizard|mediaplayer_wizard]]
@@ -12,5 +14,6 @@ Please refer to the details of the following pre defined definitions. This is ai
 * [[Reference Definition philips_hue|philips_hue]]
 * [[Reference Definition showcase|showcase]]
 * [[Reference Definition tvfavorites_template|tvfavorites_template]]
+* [[Reference Definition unraid simple|unraid simple]]
 * [[Reference Definition unraid simple|unraid simple]]
 

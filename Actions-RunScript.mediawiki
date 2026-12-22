@@ -28,6 +28,9 @@ Runs a script. Script results will be parsed by the resultparser.
 |parseoption
 |Option, how to parse the result (eg store, split,tokenize...)
 |-
+|parseflags
+|Flags for parser
+|-
 |parsetoken
 |tokenize token to use
 |}</div>

@@ -12,7 +12,7 @@ You can filter the discover result by passing the following parameters::
 |Discover only specific Onkyo models
 |-
 |timeout
-|Specifies the timout for discover
+|Specifies the timeout for discover
 |}</div>
 
 Blank options will not be used.

@@ -1,0 +1,13 @@
+[[https://github.com/thica/ORCA-Remote/blob/master/src/wikidoc/images/orca.png]]
+= ParseResult =
+
+Parses a string into vars
+
+<div style="overflow:auto; ">
+{| class="wikitable"
+! align="left" | Attribute
+! align="left" | Description
+|-
+|string
+|parseresult
+|}</div>

@@ -17,7 +17,8 @@ This action will not modify the error code
 * queue: Dumps the current queue
 * vars: Dumps all vars
 * actions: Dumps all actions
-* definitionvars: Dumps all defitions vars
+* definitionvars: Dumps all definitions vars
+* widgets: dumps all widget names
 |-
 |filter
 |Filter to apply, just showing elements which CONTAIN the filter token (not for type = queue)

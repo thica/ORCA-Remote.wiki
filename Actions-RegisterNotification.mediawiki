@@ -14,8 +14,8 @@ This action will not modify the error code
 |registernotification
 |notification string to register
 |action to be executed
-|Page filter on which the the action should be applied. This can be "ALL" execute it independed of the pagename (default). Can be "NOPOPUP" to execute it only on non popup pages, Can be "POPUP" to execute it on all popup pages. Can be "FIRSTPAGE" to execute it only the first shown definition page, Does not execute it multiple time
+|Page filter on which the action should be applied. This can be "ALL" execute it independent of the pagename (default). Can be "NOPOPUP" to execute it only on non popup pages, Can be "POPUP" to execute it on all popup pages. Can be "FIRSTPAGE" to execute it only the first shown definition page, Does not execute it multiple time
 |}</div>
 
-All further parameter will passed as actions pars to the action
+All further parameter will be passed as actions pars to the action
 

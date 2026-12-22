@@ -1,0 +1,46 @@
+[[https://github.com/thica/ORCA-Remote/blob/master/src/wikidoc/images/orca.png]]
+
+Creates lists to loop though
+
+= CreateActionList =
+Creates lists to loop though, the lists itself needs to be compiled by the object
+This action will not modify the error code
+
+<div style="overflow:auto; ">
+{| class="wikitable"
+! align="left" | Attribute
+! align="left" | Description
+|-
+|string
+|createactionlist
+|-
+|type
+|The type of actionlist to create, could be one of the following values
+* interfaces
+* scripts
+|-
+|filter
+|An optional filter to pass the createlist function
+* for interfaces:
+** "needspause": all interfaces which needs a pause
+** "needsresume": all interfaces which needs a resume
+** "needsrestore": all interfaces which needs a restore (pause and resume)
+** "needsdeinit": all interfaces which needs deinitialisation
+** "all": all interfaces
+* for scripts:
+** "needspause": all scripts which needs a pause
+** "needsresume": all scripts which needs a resume
+** "needsrestore": all scripts which needs a restore (pause and resume)
+** "needsdeinit": all scripts which needs deinitialisation
+** "all": all scripts
+|-
+|functionname
+|The function to be called for each list entry
+|}</div>
+
+A short example:
+<div style="overflow-x: auto;">
+```xml
+<action name="" string="createactionlist" type="interfaces" filter="all" functionname="myfunctionforeachinterface"/>
+```
+</div>

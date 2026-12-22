@@ -1,7 +1,7 @@
 [[https://github.com/thica/ORCA-Remote/blob/master/src/wikidoc/images/orca.png]]
 = FILEBROWSER =
 
-The button widget lets the user select a file or folder
+The button widget lets the user select a file or folder. The result will be stored in the variable: "filebrowserfile". You should define a standard action which defines what to do, if something has been selected
 
 The following attributes are additional attributes to common widget attributes
 <div style="overflow:auto; ">

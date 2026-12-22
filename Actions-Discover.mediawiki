@@ -16,8 +16,8 @@ Discovers either a device for a configuration / Interface or discovers all. The 
 |The name of the config to discover. Only valid if you apply the interface name
 |-
 |gui
-|If set to '1', amessage is shown and the DISCOVERFAILED variable will be set to TRUE or FALSE. In this case the LASTERRORCODE is invalid.
-If gui set to 0, a silent discover is performed and the LASTERRORCoDE is set to '0' if successfull or '1' if failed.
+|If set to '1', a message is shown and the DISCOVERFAILED variable will be set to TRUE or FALSE. In this case the LASTERRORCODE is invalid.
+If gui set to 0, a silent discover is performed and the LASTERRORCoDE is set to '0' if successful or '1' if failed.
 
 |}</div>
 A short example:

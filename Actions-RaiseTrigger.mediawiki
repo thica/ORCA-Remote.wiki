@@ -1,0 +1,24 @@
+[[https://github.com/thica/ORCA-Remote/blob/master/src/wikidoc/images/orca.png]]
+= raisetrigger =
+Raises a trigger action by the interface, in case the interface couldn't detect it.
+
+<div style="overflow:auto; ">
+{| class="wikitable"
+! align="left" | Attribute
+! align="left" | Description
+|-
+|string
+|raisetrigger
+|-
+|triggername
+|Name of the interfacetrigger to raise
+|-
+|result
+|the result to be passed to the trigger
+|}</div>
+A short example:
+<div style="overflow-x: auto;">
+```xml
+<action name="" string="raisetrigger" triggername ="Application.OnVolumeChanged" result="12" interface="kodi" configname="main" />
+```
+</div>

@@ -1,0 +1,33 @@
+[[https://github.com/thica/ORCA-Remote/blob/master/src/wikidoc/images/orca.png]]
+
+= Amazon Alexa Default =
+
+Sends text commands to Alexa, as if they were spoken to the Echo device, and api commands (player control, speak, do not disturb). Reads the player status.
+
+*textcommand1 ... textcommand30: sends the text of the interface setting "Text command 1" ... "Text command 30"
+*textcommand: sends a free text, given by the command parameter "alexatext", eg: commandparameter='{"alexatext":"Wie sp&#228;t ist es"}'
+*login_start, login_finish, logout: login handling (normally done by the buttons in the interface settings). login_finish expects the address of the final page in the command parameter "alexatext"
+
+A text can start with a device name, separated by "|": "Echo Show K&#252;che|Wie sp&#228;t ist es". Without a device name, the device from the interface setting is used.
+
+ORCA standard commands, sent as api commands (language independent). They act on the player of the device (music, radio): without a running player, nothing happens:
+*play, pause, skip_forward, skip_back
+*shuffle_on, shuffle_off, repeat_on, repeat_off: depend on the music service
+*setvolume: the volume 0-100 (var volumetoset)
+
+ORCA standard commands, sent as text commands. The texts come from the language file of the interface (ORCA language, should match the language of the Alexa account):
+*stop (stops news, timers and alarms as well), volume_up, volume_down, info (what song is this)
+*fast_forward, fast_rewind (30 seconds), next_chapter, previous_chapter: depend on the music service
+
+Further commands:
+*speak: Alexa speaks the text of the command parameter "alexatext" (no double quotes in the text)
+*dnd_on, dnd_off: do not disturb on / off
+*getplayerstatus, getvolume: read the player status of the device. The result comes a moment later (in the background) in the vars ALEXA_PLAYER_STATE (PLAYING, PAUSED, BUFFERING or IDLE), ALEXA_PLAYER_TITLE, ALEXA_PLAYER_ARTIST, ALEXA_PLAYER_ALBUM, ALEXA_PLAYER_PROVIDER, ALEXA_PLAYER_VOLUME (0-100) and ALEXA_PLAYER_MUTED (0/1). getvolume sets the return var (retvar) to the volume as well. Use var links (addvarlink) to update widgets.
+
+Not supported: toggle commands (pause_toggle, shuffle_toggle, repeat_toggle), mute, record, power and navigation commands.
+
+Own commands can use the interface commands directly:
+*cmd='TextCommand' params='text'
+*cmd='ApiCommand' params='&lt;api&gt;|&lt;json&gt;' with api np/command (player command, eg {"type":"PauseCommand"}), sequence (sequence command, the key type is the command, eg {"type":"Alexa.Speak","textToSpeak":"Hallo"}) or dnd (eg {"enabled":true}). The device, the locale and the customer id are added by the interface. An optional key "device" selects an other device.
+*cmd='GetPlayerStatus' params='prefix of the result vars'
+

@@ -14,6 +14,8 @@ If you want to create new interfaces your new type of devices, you can create yo
 |-
 |
 : Guide to set up ORCA.
+* [[listofcodeset|Pre defined codesets]]
+* [[The setup dialog|The setup dialog]]
 * [[ORCA explained|ORCA explained]]
 * [[Getting Started|Getting Started]]
 * [[Security Warning|Security Warning]]
@@ -22,7 +24,7 @@ If you want to create new interfaces your new type of devices, you can create yo
 * [[First Start|First Start]]
 * [[Configuring ORCA|Configuring ORCA]]
 * [[listofdefinitions|Pre defined definitions]]
-* [[The setup dialog|The setup dialog]]
+* [[listofmediaplayertemplates|Pre defined mediaplayer templates]]
 |}
 {| class="wikitable"
 ! For configurators
@@ -37,6 +39,7 @@ If you want to create new interfaces your new type of devices, you can create yo
 : References
 * [[Languages-Overview|Description how to use languages]]
 * [[Definitions References Overview|Description how to use predefined definitions]]
+* [[Resultparser-Overview|Description how to work the result parser]]
 * [[Fonts-Overview|Description how to work with fonts]]
 * [[Variables-Overview|Description how to work with variables]]
 * [[Actions-Overview|Description of ORCA Actions, Commands, Functions and Gestures and Options]]

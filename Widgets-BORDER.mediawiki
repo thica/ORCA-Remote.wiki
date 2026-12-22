@@ -17,7 +17,6 @@ The following attributes are additional attributes to common widget attributes
 |-
 |linewidth
 |The width of the line, should be a percentage with the same systax os for the width attribute
-
 |}</div>
 
 Below you see an example for a rectangle

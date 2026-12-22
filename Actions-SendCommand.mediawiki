@@ -17,7 +17,7 @@ The core action. This sends a command to an interface. The command parameter are
 |additional parameter to pass to interface/codeset
 |-
 |interface
-|Interface to use. If not given, it will be used as gven in the following order: widget, anchor, page
+|Interface to use. If not given, it will be used as given in the following order: widget, anchor, page
 |-
 |configname
 |Configuration to use

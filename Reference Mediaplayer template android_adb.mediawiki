@@ -1,0 +1,16 @@
+[[https://github.com/thica/ORCA-Remote/blob/master/src/wikidoc/images/orca.png]]
+
+= Overview =
+
+The Android ADB Mediaplayer Templates configures the MediaPlayer to control android devices.
+
+[[https://github.com/thica/ORCA-Remote/blob/master/src/wizard templates/mediaplayer wizard/android_adb/wikidoc/mw_android_adb_main_large_landscape.png]]
+
+= Actions =
+
+This template defines two actions:
+
+* Check if $dvar(definition_alias_mediaplayer_template) on:
+* Get $dvar(definition_alias_mediaplayer_template) Power Status:
+
+

@@ -23,7 +23,7 @@ The actionname could be the name of an action, or one of the following keywords
 |Optional: Name of the page, for which Pagestart/stop Actions to call (only if actionname is PAGESTARTACTIONS/PAGESTOPACTIONS)
 |-
 |currentpagename
-|Optional: Name of the the current pagename: (only if actionname is PAGESTARTACTIONS/PAGESTOPACTIONS)
+|Optional: Name of the current pagename: (only if actionname is PAGESTARTACTIONS/PAGESTOPACTIONS)
 |-
 |enforce
 |Optional: attribute to enforce page startaction or page stopactions (only if actionname is PAGESTARTACTIONS/PAGESTOPACTIONS). valid options are:
@@ -32,7 +32,7 @@ The actionname could be the name of an action, or one of the following keywords
 |}</div>
 
 Actionpars:
-If the call is triggred directly by a widget click, each action parameter from the widget will create a variable with name ActionName+"_parameter_"+parameter name. This enables the called function to receive parameters
+If the call is triggered directly by a widget click, each action parameter from the widget will create a variable with name ActionName+"_parameter_"+parameter name. This enables the called function to receive parameters
 
 
 A short example:

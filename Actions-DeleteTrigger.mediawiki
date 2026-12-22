@@ -1,0 +1,24 @@
+[[https://github.com/thica/ORCA-Remote/blob/master/src/wikidoc/images/orca.png]]
+= deletetrigger =
+Removes a trigger from an interface.
+
+<div style="overflow:auto; ">
+{| class="wikitable"
+! align="left" | Attribute
+! align="left" | Description
+|-
+|string
+|deletetrigger
+|-
+|triggername
+|Name of the interfacetrigger to remove
+|-
+|actionname
+|Action which jas been registered to the inteferace
+|}</div>
+A short example:
+<div style="overflow-x: auto;">
+```xml
+<action name="" string="deletetrigger" triggername ="Application.OnVolumeChanged" actionname="trigger_on_kodivolume" interface="kodi" configname="main" />
+```
+</div>

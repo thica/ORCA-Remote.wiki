@@ -1,6 +1,6 @@
 [[https://github.com/thica/ORCA-Remote/blob/master/src/wikidoc/images/orca.png]]
 = waitforconnectivity =
-Shows an dialog to wait, until network connectivity  is etablished. This will be called on android as part of the standard actions, on resume
+Shows a dialog to wait, until network connectivity  is established. This will be called on android as part of the standard actions, on pause
 This action will not modify the error code
 
 <div style="overflow:auto; ">
@@ -8,4 +8,7 @@ This action will not modify the error code
 ! align="left" | string
 |-
 |waitforconnectivity
+|-
+|nogui
+|if 1, no gui window will appear (feault (0)
 |}</div>

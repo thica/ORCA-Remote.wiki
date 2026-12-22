@@ -11,7 +11,7 @@ There are no further attributes to the common widget attributes
 ! align="left" | Description
 |-
 |type
-|fixed: needs to be "GESTURERECORDER". Capital letters!
+|fixed: needs to be 'GESTURERECORDER'. Capital letters!
 |}</div>
 
 Below you see an example for a gesturerecorder widget

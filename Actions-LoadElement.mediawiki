@@ -24,7 +24,7 @@ Experimental: Loading (not replacing) is supported after page intialisizing as w
 |Optional: The definitioncontext (definitionvars)  to be used. If not given, the context of the page is used
 |-
 |widgetname
-|If given, the loaded element will use size and prosition of the element with this name. Only the first element of the included xml element will be used. The original widet will be removed.
+|If given, the loaded element will use size and prosition of the element with this name. Only the first element of the included xml element will be used. The original widget will be removed.
 |}</div>
 A short example:
 <div style="overflow-x: auto;">

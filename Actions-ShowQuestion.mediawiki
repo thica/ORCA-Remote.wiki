@@ -32,6 +32,6 @@ This action open a separate page where the user can answer a question. Can be us
 A short example:
 <div style="overflow-x: auto;">
 ```xml
-<action name="My Qustion" string="showquestion" title="Mytitle" message="MyMessage" actionyes="myYesAction" actionno="myNoAction"/>
+<action name="My Question" string="showquestion" title="Mytitle" message="MyMessage" actionyes="myYesAction" actionno="myNoAction"/>
 ```
 </div>

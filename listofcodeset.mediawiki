@@ -1,0 +1,14 @@
+[[https://github.com/thica/ORCA-Remote/blob/master/src/wikidoc/images/orca.png]]
+
+* [[Userdescription codeset amazon_alexa_DEFAULT|amazon_alexa_DEFAULT]]
+* [[Userdescription codeset Android_adb_Default|android_adb_DEFAULT]]
+* [[Userdescription codeset Android_adb_FIRETV|android_adb_FIRETV]]
+* [[Userdescription codeset cec_rpi_telnet|cec_rpi_telnet]]
+* [[Userdescription codeset eiscp|eiscp (ONKYO)]]
+* [[Userdescription codeset elv_max|elv_max (ELV/EQ3)]]
+* [[Userdescription codeset infrared_ccf_AQUOSV1SIMPLE|infrared_ccf_AQUOSV1SIMPLE]]
+* [[Userdescription codeset infrared_ccf_DENON RC 1099|infrared_ccf_DENON RC 1099]]
+* [[Userdescription codeset infrared_ccf_MCE|infrared_ccf_DENON RC 1099]]
+* [[Userdescription codeset infrared_OCTAGON 1018 HD|infrared_ccf_OCTAGON 1018 HD]]
+* [[Userdescription codeset velux_kix300|velux_kix300]]
+

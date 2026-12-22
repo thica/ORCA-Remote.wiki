@@ -1,7 +1,7 @@
 [[https://github.com/thica/ORCA-Remote/blob/master/src/wikidoc/images/orca.png]]
 = Tool to write the repository =
 
-This (internal) tool writes the repository to the ORCA server. (dont try it yourself)
+This (internal) tool writes the repository to the ORCA server. (do not try it yourself)
 <div style="overflow:auto; ">
 {| class="wikitable"
 ! align="left" | Attribute

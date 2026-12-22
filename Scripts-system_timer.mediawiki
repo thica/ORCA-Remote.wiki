@@ -1,0 +1,13 @@
+[[https://github.com/thica/ORCA-Remote/blob/master/src/wikidoc/images/orca.png]]
+= System Timer Evenets=
+
+This is a helper script to schedule timer events
+<div style="overflow:auto; ">
+{| class="wikitable"
+! align="left" | Attribute
+! align="left" | Description
+|-
+|cmd_type
+|The requested helper function: Only "Register" od "UnRegister"
+|}</div>
+

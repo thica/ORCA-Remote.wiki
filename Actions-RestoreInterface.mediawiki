@@ -1,0 +1,25 @@
+[[https://github.com/thica/ORCA-Remote/blob/master/src/wikidoc/images/orca.png]]
+= RestoreInterFace =
+
+Restores an interface: Usual a combination of OnPause and OnResesume, but could be something more specific
+
+<div style="overflow:auto; ">
+{| class="wikitable"
+! align="left" | Attribute
+! align="left" | Description
+|-
+|interface
+|Interface to use.
+|-
+|configname
+|Configuration to use
+|-
+|force
+|Forces a resume, even if the interface is not connected
+|}</div>
+A short example:
+<div style="overflow-x: auto;">
+```xml
+<action name="" string="restoreinterface" interface="kodi" configname="main" force="false"/>
+```
+</div>

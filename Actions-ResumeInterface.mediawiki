@@ -1,0 +1,25 @@
+[[https://github.com/thica/ORCA-Remote/blob/master/src/wikidoc/images/orca.png]]
+= ResumeInterFace =
+
+Resumes an interface
+
+<div style="overflow:auto; ">
+{| class="wikitable"
+! align="left" | Attribute
+! align="left" | Description
+|-
+|interface
+|Interface to use.
+|-
+|configname
+|Configuration to use
+|-
+|force
+|Forces a Resume, even if the interface is connected
+|}</div>
+A short example:
+<div style="overflow-x: auto;">
+```xml
+<action name="" string="resumeinterface" interface="kodi" configname="main" />
+```
+</div>

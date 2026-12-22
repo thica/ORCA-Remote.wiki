@@ -1,6 +1,6 @@
 [[https://github.com/thica/ORCA-Remote/blob/master/src/wikidoc/images/orca.png]]
 = codeset =
-A helper action for interfaces. If an interface supports codesets, then all codeset actions will be executed by this action. The name is mandantory
+A helper action for interfaces. If an interface supports codesets, then all codeset actions will be executed by this action. The name is mandatory
 Not for public use!
 <div style="overflow:auto; ">
 {| class="wikitable"

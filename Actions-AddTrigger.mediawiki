@@ -1,6 +1,6 @@
 [[https://github.com/thica/ORCA-Remote/blob/master/src/wikidoc/images/orca.png]]
 = addtrigger =
-Registers / Deregisters a trigger to an interface. If the interface supports triggers and support the registered trigger, the action assigned to the trigger, will get called. Do not forget to deregister the trigger, if your action will interact with screen elements on a specific page.
+Registers a trigger to an interface. If the interface supports triggers and support the registered trigger, the action assigned to the trigger, will get called.
 
 <div style="overflow:auto; ">
 {| class="wikitable"
@@ -20,7 +20,7 @@ Registers / Deregisters a trigger to an interface. If the interface supports tri
 |Destination variable to return to
 |-
 |getvar
-|Variable to parse: Variable, which get parsed from the trigger result. This could be an codeset code as well. In this case, it needs to start with 'codesetcode:'
+|Variable to parse: Variable, which get parsed from the trigger result. This could be a codeset code as well. In this case, it needs to start with 'codesetcode:'
 |}</div>
 A short example:
 <div style="overflow-x: auto;">

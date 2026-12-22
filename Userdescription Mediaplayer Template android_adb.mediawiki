@@ -1,0 +1,18 @@
+[[https://github.com/thica/ORCA-Remote/blob/master/src/wikidoc/images/orca.png]]
+
+= Android by ADB =
+
+The Android ADB Mediaplayer Templates configures the MediaPlayer to control android devices.
+There is no discover in place, so you need either to configure the android_adb host options manually, or you need to configure the discover settings which fits to your device.
+Remark: Not all android devices supports volume control
+
+Key features:
+* Works for large screen sizes and all orientations (as the mediaplayer template does)
+* There some standard apps configured, which likely will not fit to your android device
+
+
+[[https://github.com/thica/ORCA-Remote/blob/master/src/wizard templates/mediaplayer wizard/android_adb/wikidoc/mw_android_adb_main_large_landscape.png]]
+
+The main page in large screen and landscape mode
+
+

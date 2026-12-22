@@ -1,0 +1,11 @@
+[[https://github.com/thica/ORCA-Remote/blob/master/src/wikidoc/images/orca.png]]
+
+= CCF AQUOSV1SIMPLE =
+
+This codeset defines CCF commands as generic infrared commands, which can be used by th iTAch, Keene Kira, and the IR on Android interfaces
+This codeset defines the available commands for controlling Aquos TVs (European version)
+This is a very reduced command set for the purpose to switch on(switch off the TV.
+As the TV does not have a separate on/off command, power_on and power_off leads to power_toggle
+
+* Special Commands: "power_toggle1" and "power_toggle2" are defined as further variations
+

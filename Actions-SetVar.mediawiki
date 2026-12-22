@@ -8,7 +8,7 @@ Simple: sets a variable name to a given value. The value can be either a constan
 ! align="left" | Description
 |-
 |string
-|setvar
+|setcvar
 |-
 |varname
 |Variable name to change its value
@@ -17,7 +17,10 @@ Simple: sets a variable name to a given value. The value can be either a constan
 |Value to set
 |-
 |varcontext
-|Optinal:Context of the variable. Makes a variable local to the context
+|Optional:Context of the variable. Makes a variable local to the context
+|-
+|target
+|Optional: must be "global" (default if no context is given) or "local" if you want to set the var within the context.
 |}</div>
 
 You can use the short form as well:

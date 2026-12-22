@@ -2,7 +2,7 @@
 = ANCHOR =
 The anchor widget has not a screen representation. It is used to create a virtual rectangle, where you can place widgets into. All widget coordinates are relative to the anchor position.
 
-There is only one additional attribute to common widget attributs
+There is only one additional attribute to common widget attributes
 
 <div style="overflow:auto; ">
 {| class="wikitable"

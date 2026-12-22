@@ -17,7 +17,7 @@ A typical definition file has two sections: the
 <defaultfont></defaultfont>
 <fontsize_button>%h30</fontsize_button>
 <fontsize_text>%h30</fontsize_text>
-<support>http://www.orca-remote.org/forum/</support>
+<support>https://github.com/thica/ORCA-Remote/discussions</support>
 <definitionvars>{"definition_devicename_panasonictvir":"PANASONICTVIR","definition_devicename_tvtemplate":"SHARED"}</definitionvars>
 </def_parameter>
 <pages xmlns:xi="http://www.w3.org/2001/XInclude">
@@ -37,7 +37,6 @@ A typical definition file has two sections: the
 <setting name="FNCodeset" parameter="CODESET_Keene_Kira_PANASONIC TV N2QAYB000181.xml"/>
 <setting name="TimeToClose" parameter="10"/>
 <setting name="DisableInterFaceOnError" parameter="0"/>
-<setting name="DisconnectInterFaceOnSleep" parameter="1"/>
 </configuration>
 </interface>
 <interface name="iTach">
@@ -49,7 +48,6 @@ A typical definition file has two sections: the
 <setting name="Module" parameter="1"/>
 <setting name="TimeToClose" parameter="10"/>
 <setting name="DisableInterFaceOnError" parameter="0"/>
-<setting name="DisconnectInterFaceOnSleep" parameter="1"/>
 </configuration>
 </interface>
 </interface_setup>

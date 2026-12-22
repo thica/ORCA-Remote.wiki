@@ -1,0 +1,30 @@
+[[https://github.com/thica/ORCA-Remote/blob/master/src/wikidoc/images/orca.png]]
+= TV-Logos Helper =
+
+This is a helper script for Enigma commands
+<div style="overflow:auto; ">
+{| class="wikitable"
+! align="left" | Attribute
+! align="left" | Description
+|-
+|cmd_type
+|The requested helper function: can be "get_tvlogofile","normalize_reference" or "normalize_channelname"
+|-
+|reference
+|for "normalize_reference": The reference string to be normalized, for "get_tvlogofile" the reference to find
+|-
+|channelname
+|for "normalize_channelname": The channelname string to be normalized, for "get_tvlogofile" the name to find
+|-
+|removehd
+|for "normalize_channelname": boolean flag if HD, UHD / SD flags should be removed
+|-
+|logopackfoldername
+|For "get_tvlogofile": the name of the folder (only the folder name, not the fullpath) in "recources" , below "tvlogos"
+|}</div>
+
+Remarks:
+"get_tvlogofile": Return a logo filename for the given reference or channelname
+"get_channelreference": Will return the channel reference for a channel number
+"assign_channels": Sets the TV Logos for the parsed channels
+

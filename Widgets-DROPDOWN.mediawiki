@@ -29,8 +29,10 @@ The following attributes are additional attributes to button widget attributes:
 |If you want a colored frame around the dropdown, this specifies the frame width, either in relative pixels or in percentage, If not given, a defult vaule will be used
 |-
 |sorted
-|(0/1) If set, the captions of the dropdown will be sorted, It will not sorte the actions, so use it only if you use the same action for each item
-
+|(0/1) If set, the captions of the dropdown will be sorted, It will not sort the actions, so use it only if you use the same action for each item
+|-
+|setcaption
+|(0/1) If set, the caption of the main button will be set to the selected dropdown value
 |}</div>
 
 Below you see an example for a dropdown widget

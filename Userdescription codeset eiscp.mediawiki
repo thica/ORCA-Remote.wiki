@@ -1,0 +1,7 @@
+[[https://github.com/thica/ORCA-Remote/blob/master/src/wikidoc/images/orca.png]]
+
+= EISCP (Onkyo) =
+
+This codeset defines the available commands for controlling Onkyo devices (mainly receivers) by the ISCP protocoll over ethernet (EISCP).
+The ISCP protocol definition is massive, and all of them are defined within this codeset. but not all of them are linked to standard commands. Have a look into the codeset to find additional commands
+

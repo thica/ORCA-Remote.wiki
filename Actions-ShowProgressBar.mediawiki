@@ -3,7 +3,7 @@
 Shows a progressar popup, updates the progressbar value & bar or closes a progressbar popup
 * If title and message are given, it creates a new progressbar.
 * If title is not given, but current is given, it updates the progressbar
-* If title, message and currrent are not not given, the progressbar is closed
+* If title, message and current are not given, the progressbar is closed
 
 <div style="overflow:auto; ">
 {| class="wikitable"
@@ -24,9 +24,15 @@ Shows a progressar popup, updates the progressbar value & bar or closes a progre
 |-
 |max
 |Maximum value of the progress bar (Minimum is always 0)
+|-
+|cmd_type
+|Shows the action for the progressbar: One of 'new', 'close', 'update'
+|-
+|nocancelbutton
+|If the cancelbutton will be shown, otherwise not (default 1)
+
 |}</div>
 
-If title is empty, message is empty and current is 0, the the progressbar will be closed
 A short example:
 <div style="overflow-x: auto;">
 ```xml

@@ -1,0 +1,13 @@
+[[https://github.com/thica/ORCA-Remote/blob/master/src/wikidoc/images/orca.png]]
+
+= Velux KIX300 =
+
+This codeset defines the available commands for the Velux KIX300 interface.
+
+Commands:
+*logon: logs on to the Velux account
+*gethome: reads the home, the result is stored in the variable "velux_home"
+*getroomdevices: reads the devices of a room, needs the parameters "home" and "room", the result is stored in the variable "velux_device_names"
+*getdevicestate: reads the state of a device, needs the parameters "home", "room" and "device", the result is stored in the variable "velux_device_state"
+*setdevicestate: sets the position of a device, needs the parameters "home", "room", "device" and "position"
+

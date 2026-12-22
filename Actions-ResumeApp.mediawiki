@@ -1,7 +1,7 @@
 [[https://github.com/thica/ORCA-Remote/blob/master/src/wikidoc/images/orca.png]]
 
 = resumeapp =
-This helper function enable to resume the app, in case thhis event is not fired or is missed by the sstem
+This helper function enable to resume the app, in case this event is not fired or is missed by the system
 This action will not modify the error code
 
 <div style="overflow:auto; ">

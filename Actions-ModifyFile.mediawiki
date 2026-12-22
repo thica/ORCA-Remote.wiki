@@ -1,7 +1,7 @@
 [[https://github.com/thica/ORCA-Remote/blob/master/src/wikidoc/images/orca.png]]
 = modifyfile =
 Provides some common file operations like copy, rename, delete. All Operations can only be performed on files within the definition folder, so all pathes must be relative to the definition root folder. For copyfolder the abspath argument gives you access as a source for folder outside the definition folder
-This action will modify the error code (0=success, 1=failure), existfile will not modify the error coee
+This action will modify the error code (0=success, 1=failure), existfile will not modify the error code
 
 <div style="overflow:auto; ">
 {| class="wikitable"

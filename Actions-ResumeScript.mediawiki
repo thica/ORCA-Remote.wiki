@@ -1,0 +1,22 @@
+[[https://github.com/thica/ORCA-Remote/blob/master/src/wikidoc/images/orca.png]]
+= ResumeScript =
+
+Resumes a Script
+
+<div style="overflow:auto; ">
+{| class="wikitable"
+! align="left" | Attribute
+! align="left" | Description
+|-
+|script
+|Script to use.
+|-
+|configname
+|Configuration to use
+|}</div>
+A short example:
+<div style="overflow-x: auto;">
+```xml
+<action name="" string="resumescript" script="myscript" configname="main" />
+```
+</div>

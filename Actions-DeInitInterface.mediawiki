@@ -1,0 +1,22 @@
+[[https://github.com/thica/ORCA-Remote/blob/master/src/wikidoc/images/orca.png]]
+= DeInitInterFace =
+
+De-Initializes an interface: Usual done by the system at programm end
+
+<div style="overflow:auto; ">
+{| class="wikitable"
+! align="left" | Attribute
+! align="left" | Description
+|-
+|interface
+|Interface to use.
+|-
+|configname
+|Configuration to use
+|}</div>
+A short example:
+<div style="overflow-x: auto;">
+```xml
+<action name="" string="deinitinterface" interface="kodi" configname="main"/>
+```
+</div>
