@@ -16,6 +16,7 @@ To set up a development environment for ORCA you need the following components:
 * Kivy 2.3
 * The Python modules listed in [https://github.com/thica/ORCA-Remote/blob/master/src/PyCharm%20Project%20MultiOs/requirements.txt requirements.txt], install them with: pip install -r requirements.txt
 * PyCharm as IDE (optional)
+* Some environment variables, set before the IDE is started, see [[Development Environment]]
 
 How to build the ORCA packages for Android, Linux and Windows is described in [https://github.com/thica/ORCA-Remote/blob/master/custombuildscripts/HowToCompileOrca.md HowToCompileOrca.md].
 

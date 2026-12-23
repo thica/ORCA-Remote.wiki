@@ -58,6 +58,7 @@ If you want to create new interfaces your new type of devices, you can create yo
 * [[The Code Structure|The Code Structure]]
 * [[The Framework|The Framework]]
 * [[Source Control|Source Control]]
+* [[Development Environment|Development Environment]]
 ; The repository manager
 : An overview about the principles of the repository manager and how to use it
 * [[Repository Manager Overview|Overview]]
